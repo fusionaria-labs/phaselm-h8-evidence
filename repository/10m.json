@@ -1,0 +1,579 @@
+{
+ "hidden_controls": {
+  "gold_pass": 128,
+  "swapped_pass": 0
+ },
+ "clusters": {
+  "click": 2,
+  "fsspec": 4,
+  "jinja2": 2,
+  "mpmath": 7,
+  "networkx": 6,
+  "pygments": 3,
+  "requests": 1,
+  "rich": 1,
+  "sympy": 6,
+  "ajv": 8,
+  "effect": 8,
+  "rxjs": 8,
+  "zod": 8
+ },
+ "arms": {
+  "none": {
+   "item_resolution": [
+    0.3984375,
+    0.34328358208955223,
+    0.45283018867924524
+   ],
+   "item_edit": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "pair_resolution": [
+    0.09375,
+    0.057971014492753624,
+    0.14705882352941177
+   ],
+   "pair_edit": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "pair_joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "counts": {
+    "item_resolution": 51,
+    "item_edit": 0,
+    "pair_resolution": 6,
+    "pair_edit": 0,
+    "pair_joint": 0
+   },
+   "free_resolution_correct": 50,
+   "out_of_grammar_candidates_for_review": [],
+   "opposite_resolution": 55,
+   "unchanged_pair_resolution": 33,
+   "vs_none": {
+    "changed_resolution": 0,
+    "changed_edit": 0,
+    "mean_digit_logits_l2": 0.0
+   },
+   "language": {
+    "py": [
+     2,
+     0
+    ],
+    "ts": [
+     4,
+     0
+    ]
+   }
+  },
+  "gold_source": {
+   "item_resolution": [
+    0.390625,
+    0.3214285714285714,
+    0.45333333333333337
+   ],
+   "item_edit": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "pair_resolution": [
+    0.125,
+    0.05405405405405406,
+    0.18840579710144928
+   ],
+   "pair_edit": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "pair_joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "counts": {
+    "item_resolution": 50,
+    "item_edit": 0,
+    "pair_resolution": 8,
+    "pair_edit": 0,
+    "pair_joint": 0
+   },
+   "free_resolution_correct": 43,
+   "out_of_grammar_candidates_for_review": [],
+   "opposite_resolution": 57,
+   "unchanged_pair_resolution": 29,
+   "vs_none": {
+    "changed_resolution": 50,
+    "changed_edit": 119,
+    "mean_digit_logits_l2": 1.7004455755395724
+   },
+   "language": {
+    "py": [
+     5,
+     0
+    ],
+    "ts": [
+     3,
+     0
+    ]
+   }
+  },
+  "gold_h8": {
+   "item_resolution": [
+    0.3125,
+    0.21875,
+    0.3840579710144928
+   ],
+   "item_edit": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "pair_resolution": [
+    0.09375,
+    0.03225806451612903,
+    0.15492957746478875
+   ],
+   "pair_edit": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "pair_joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "counts": {
+    "item_resolution": 40,
+    "item_edit": 0,
+    "pair_resolution": 6,
+    "pair_edit": 0,
+    "pair_joint": 0
+   },
+   "free_resolution_correct": 29,
+   "out_of_grammar_candidates_for_review": [],
+   "opposite_resolution": 41,
+   "unchanged_pair_resolution": 34,
+   "vs_none": {
+    "changed_resolution": 58,
+    "changed_edit": 108,
+    "mean_digit_logits_l2": 3.4759663156479643
+   },
+   "language": {
+    "py": [
+     4,
+     0
+    ],
+    "ts": [
+     2,
+     0
+    ]
+   }
+  },
+  "native": {
+   "item_resolution": [
+    0.2890625,
+    0.21875,
+    0.3424657534246575
+   ],
+   "item_edit": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "pair_resolution": [
+    0.015625,
+    0.0,
+    0.046153846153846156
+   ],
+   "pair_edit": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "pair_joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "counts": {
+    "item_resolution": 37,
+    "item_edit": 0,
+    "pair_resolution": 1,
+    "pair_edit": 0,
+    "pair_joint": 0
+   },
+   "free_resolution_correct": 15,
+   "out_of_grammar_candidates_for_review": [],
+   "opposite_resolution": 35,
+   "unchanged_pair_resolution": 59,
+   "vs_none": {
+    "changed_resolution": 72,
+    "changed_edit": 105,
+    "mean_digit_logits_l2": 3.945603538144202
+   },
+   "language": {
+    "py": [
+     1,
+     0
+    ],
+    "ts": [
+     0,
+     0
+    ]
+   },
+   "route": {
+    "all": {
+     "items": 128,
+     "wrong_top1": 243,
+     "queries": 256,
+     "wrong_records": 4709,
+     "selected": 4912,
+     "gold_recalled": 30,
+     "candidate_records_range": [
+      5902,
+      5920
+     ],
+     "edit_items": 0,
+     "resolution_items": 37
+    },
+    "caller_tokens": {
+     "median": 52.5,
+     "low": {
+      "items": 64,
+      "wrong_top1": 126,
+      "queries": 128,
+      "wrong_records": 2260,
+      "selected": 2340,
+      "gold_recalled": 17,
+      "candidate_records_range": [
+       5902,
+       5920
+      ],
+      "edit_items": 0,
+      "resolution_items": 26
+     },
+     "high": {
+      "items": 64,
+      "wrong_top1": 117,
+      "queries": 128,
+      "wrong_records": 2449,
+      "selected": 2572,
+      "gold_recalled": 13,
+      "candidate_records_range": [
+       5902,
+       5920
+      ],
+      "edit_items": 0,
+      "resolution_items": 11
+     }
+    },
+    "records": {
+     "median": 89.5,
+     "low": {
+      "items": 64,
+      "wrong_top1": 120,
+      "queries": 128,
+      "wrong_records": 2383,
+      "selected": 2448,
+      "gold_recalled": 15,
+      "candidate_records_range": [
+       5902,
+       5920
+      ],
+      "edit_items": 0,
+      "resolution_items": 19
+     },
+     "high": {
+      "items": 64,
+      "wrong_top1": 123,
+      "queries": 128,
+      "wrong_records": 2326,
+      "selected": 2464,
+      "gold_recalled": 15,
+      "candidate_records_range": [
+       5902,
+       5920
+      ],
+      "edit_items": 0,
+      "resolution_items": 18
+     }
+    },
+    "candidate_records": {
+     "median": 5911.0,
+     "low": {
+      "items": 64,
+      "wrong_top1": 117,
+      "queries": 128,
+      "wrong_records": 2410,
+      "selected": 2560,
+      "gold_recalled": 15,
+      "candidate_records_range": [
+       5902,
+       5902
+      ],
+      "edit_items": 0,
+      "resolution_items": 9
+     },
+     "high": {
+      "items": 64,
+      "wrong_top1": 126,
+      "queries": 128,
+      "wrong_records": 2299,
+      "selected": 2352,
+      "gold_recalled": 15,
+      "candidate_records_range": [
+       5920,
+       5920
+      ],
+      "edit_items": 0,
+      "resolution_items": 28
+     }
+    },
+    "wrong_top1_ci": [
+     0.94921875,
+     0.8975354947306791,
+     0.9930555555555557
+    ],
+    "gold_recalled_ci": [
+     0.1171875,
+     0.0625,
+     0.18749999999999994
+    ],
+    "any_wrong_scope_ci": [
+     1.0,
+     0.9999999999999997,
+     1.0000000000000002
+    ],
+    "other_definition_top1_ci": [
+     0.984375,
+     0.9708333333333332,
+     0.99609375
+    ],
+    "twin_top1_ci": [
+     0.01953125,
+     0.004098360655737705,
+     0.0375
+    ]
+   }
+  },
+  "filtered": {
+   "item_resolution": [
+    0.296875,
+    0.20634920634920634,
+    0.37857142857142856
+   ],
+   "item_edit": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "pair_resolution": [
+    0.09375,
+    0.02082270408163266,
+    0.16666666666666669
+   ],
+   "pair_edit": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "pair_joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "counts": {
+    "item_resolution": 38,
+    "item_edit": 0,
+    "pair_resolution": 6,
+    "pair_edit": 0,
+    "pair_joint": 0
+   },
+   "free_resolution_correct": 23,
+   "out_of_grammar_candidates_for_review": [],
+   "opposite_resolution": 38,
+   "unchanged_pair_resolution": 44,
+   "vs_none": {
+    "changed_resolution": 56,
+    "changed_edit": 92,
+    "mean_digit_logits_l2": 3.240614317740384
+   },
+   "language": {
+    "py": [
+     3,
+     0
+    ],
+    "ts": [
+     3,
+     0
+    ]
+   },
+   "route": {
+    "all": {
+     "items": 128,
+     "wrong_top1": 0,
+     "queries": 256,
+     "wrong_records": 0,
+     "selected": 5106,
+     "gold_recalled": 255,
+     "candidate_records_range": [
+      34,
+      626
+     ],
+     "edit_items": 0,
+     "resolution_items": 38
+    },
+    "caller_tokens": {
+     "median": 52.5,
+     "low": {
+      "items": 64,
+      "wrong_top1": 0,
+      "queries": 128,
+      "wrong_records": 0,
+      "selected": 2541,
+      "gold_recalled": 128,
+      "candidate_records_range": [
+       37,
+       474
+      ],
+      "edit_items": 0,
+      "resolution_items": 28
+     },
+     "high": {
+      "items": 64,
+      "wrong_top1": 0,
+      "queries": 128,
+      "wrong_records": 0,
+      "selected": 2565,
+      "gold_recalled": 127,
+      "candidate_records_range": [
+       34,
+       626
+      ],
+      "edit_items": 0,
+      "resolution_items": 10
+     }
+    },
+    "records": {
+     "median": 89.5,
+     "low": {
+      "items": 64,
+      "wrong_top1": 0,
+      "queries": 128,
+      "wrong_records": 0,
+      "selected": 2465,
+      "gold_recalled": 127,
+      "candidate_records_range": [
+       34,
+       626
+      ],
+      "edit_items": 0,
+      "resolution_items": 19
+     },
+     "high": {
+      "items": 64,
+      "wrong_top1": 0,
+      "queries": 128,
+      "wrong_records": 0,
+      "selected": 2641,
+      "gold_recalled": 128,
+      "candidate_records_range": [
+       90,
+       626
+      ],
+      "edit_items": 0,
+      "resolution_items": 19
+     }
+    },
+    "candidate_records": {
+     "median": 122.5,
+     "low": {
+      "items": 64,
+      "wrong_top1": 0,
+      "queries": 128,
+      "wrong_records": 0,
+      "selected": 2448,
+      "gold_recalled": 128,
+      "candidate_records_range": [
+       34,
+       122
+      ],
+      "edit_items": 0,
+      "resolution_items": 25
+     },
+     "high": {
+      "items": 64,
+      "wrong_top1": 0,
+      "queries": 128,
+      "wrong_records": 0,
+      "selected": 2658,
+      "gold_recalled": 127,
+      "candidate_records_range": [
+       123,
+       626
+      ],
+      "edit_items": 0,
+      "resolution_items": 13
+     }
+    },
+    "wrong_top1_ci": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "gold_recalled_ci": [
+     0.99609375,
+     0.9880952380952381,
+     1.0000000000000002
+    ],
+    "any_wrong_scope_ci": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "other_definition_top1_ci": [
+     0.296875,
+     0.148141627543036,
+     0.4411764705882354
+    ],
+    "twin_top1_ci": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "paired_edit_differences": {
+  "gold_source minus none": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "gold_source minus gold_h8": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "gold_h8 minus native": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "filtered minus native": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hoeffding_upper_margin": 0.38815495567777736
+}

@@ -1,0 +1,25 @@
+{
+ "torch": "2.12.1+cu130",
+ "python": "3.12.14",
+ "node": "v24.19.0",
+ "tokenizers": "0.22.2",
+ "phase_lm_hold": true,
+ "channels": 4096,
+ "phase_lm_sha256": "549cde20d9dd94af0f356eac5dc7202de40985b1504bc5a2100054e0aa16cd64",
+ "items_sha256": "09cbed530b4d5fc3a158d725e7dfead9fc7c5b0bb6742d5d793abcd3cc1aecd2",
+ "tok_sha256": "4335b5f29139c1294a5a885510ddc568ee2924018ff1de78b2940c085c19d31c",
+ "versions": {
+  "click": "8.5.0",
+  "fsspec": "2026.7.0",
+  "jinja2": "3.1.6",
+  "mpmath": "1.3.0",
+  "networkx": "3.6.1",
+  "pygments": "2.21.0",
+  "requests": "2.34.2",
+  "rich": "15.0.0",
+  "sympy": "1.14.0",
+  "ajv": "8.20.0",
+  "rxjs": "7.8.2",
+  "zod": "4.4.3"
+ }
+}

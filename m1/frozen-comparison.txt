@@ -1,0 +1,47 @@
+| | 10M P5 (qreset) as run | 10M P5 (qreset) frozen | 40M mem as run | 40M mem frozen |
+|---|---:|---:|---:|---:|
+| passages per store | 320/320/320 | 320/320/320 | 128/128/128 | 320/320/320 |
+| records per store | 5158/5119/5260 | 5158/5119/5260 | 1483/1484/1484 | 5277/5255/5407 |
+| closed | 6 | 6 | 11 | 11 |
+| u0_closed | 0 | 0 | 0 | 0 |
+| gold_table_ret | 96 | 96 | 66 | 76 |
+| u0_gold_table | 0 | 0 | 0 | 0 |
+| gold_bank64k | 96 | 96 | 67 | 77 |
+| gold_bank256k | 96 | 96 | 67 | 78 |
+| store_bank64k | 36 | 36 | 7 | 4 |
+| store_bank256k | 65 | 65 | 8 | 6 |
+| table_all_store | 65 | 65 | 9 | 8 |
+| table_all_light | 65 | 65 | 9 | 8 |
+| table_top8_ret | 10 | 10 | 7 | 7 |
+| table_top32_ret | 60 | 60 | 11 | 6 |
+| table_top128_ret | 66 | 66 | 11 | 5 |
+| retbank64k_top32 | 60 | 60 | 10 | 7 |
+
+Parity (frozen stores; 96 questions; KL of the first answer token's distribution, median over questions, per seed)
+
+| reader | pair | same first token | median KL float32 (as before) | median KL float64 | min KL float64 | largest logit gap |
+|---|---|---:|---|---|---|---:|
+| 10M P5 (qreset) | table_all_store||store_bank64k | 53/96 | 2.0e+00 / 1.8e+00 / 1.7e+00 | 2.0e+00 / 1.8e+00 / 1.7e+00 | 4.6e-03 | 35.11 |
+| 10M P5 (qreset) | table_all_store||store_bank256k | 92/96 | 7.5e-03 / 6.6e-03 / 9.5e-03 | 7.5e-03 / 6.6e-03 / 9.5e-03 | 3.0e-06 | 26.19 |
+| 10M P5 (qreset) | store_bank256k||store_bank64k | 52/96 | 1.9e+00 / 1.7e+00 / 1.9e+00 | 1.9e+00 / 1.7e+00 / 1.9e+00 | 4.6e-03 | 39.13 |
+| 10M P5 (qreset) | gold_table_ret||gold_bank64k | 96/96 | -7.9e-10 / -2.9e-10 / -5.2e-10 | 3.4e-10 / 5.4e-10 / 3.9e-10 | 2.1e-12 | 3.23 |
+| 10M P5 (qreset) | gold_table_ret||gold_bank256k | 96/96 | -5.9e-11 / 1.8e-11 / -1.2e-10 | 6.3e-11 / 8.1e-11 / 7.1e-11 | 6.7e-13 | 1.50 |
+| 10M P5 (qreset) | table_top32_ret||retbank64k_top32 | 95/96 | 2.7e-07 / 7.1e-08 / 3.2e-07 | 2.4e-07 / 1.0e-07 / 3.0e-07 | 1.7e-11 | 4.52 |
+| 40M mem | table_all_store||store_bank64k | 30/96 | 1.3e+00 / 2.0e+00 / 1.1e+00 | 1.3e+00 / 2.0e+00 / 1.1e+00 | 2.7e-01 | 23.21 |
+| 40M mem | table_all_store||store_bank256k | 51/96 | 5.5e-01 / 7.7e-01 / 6.9e-01 | 5.5e-01 / 7.7e-01 / 6.9e-01 | 2.0e-02 | 19.73 |
+| 40M mem | store_bank256k||store_bank64k | 30/96 | 1.3e+00 / 2.0e+00 / 2.0e+00 | 1.3e+00 / 2.0e+00 / 2.0e+00 | 2.8e-01 | 24.26 |
+| 40M mem | gold_table_ret||gold_bank64k | 93/96 | 1.8e-02 / 2.4e-02 / 2.2e-02 | 1.8e-02 / 2.4e-02 / 2.2e-02 | 4.5e-09 | 4.39 |
+| 40M mem | gold_table_ret||gold_bank256k | 93/96 | 6.7e-03 / 5.6e-03 / 5.7e-03 | 6.7e-03 / 5.6e-03 / 5.7e-03 | 2.1e-09 | 2.15 |
+| 40M mem | table_top32_ret||retbank64k_top32 | 74/96 | 3.7e-02 / 5.6e-02 / 1.5e-01 | 3.7e-02 / 5.6e-02 / 1.5e-01 | 4.6e-08 | 7.02 |
+
+By category (frozen, summed):
+  10M P5 (qreset)  gold_table_ret     {'+dup': 28, 'moved': 16, 'moved+dup': 20, 'plain': 32} of {'moved+dup': 20, 'plain': 32, 'moved': 16, '+dup': 28}
+  10M P5 (qreset)  store_bank256k     {'+dup': 6, 'moved': 14, 'moved+dup': 15, 'plain': 30} of {'moved+dup': 20, 'plain': 32, 'moved': 16, '+dup': 28}
+  10M P5 (qreset)  table_all_store    {'+dup': 5, 'moved': 14, 'moved+dup': 15, 'plain': 31} of {'moved+dup': 20, 'plain': 32, 'moved': 16, '+dup': 28}
+  10M P5 (qreset)  table_top32_ret    {'+dup': 6, 'moved': 13, 'moved+dup': 10, 'plain': 31} of {'moved+dup': 20, 'plain': 32, 'moved': 16, '+dup': 28}
+  40M mem          gold_table_ret     {'+dup': 22, 'moved': 14, 'moved+dup': 17, 'plain': 23} of {'moved+dup': 20, 'plain': 32, 'moved': 16, '+dup': 28}
+  40M mem          store_bank256k     {'+dup': 2, 'moved': 1, 'moved+dup': 1, 'plain': 2} of {'moved+dup': 20, 'plain': 32, 'moved': 16, '+dup': 28}
+  40M mem          table_all_store    {'+dup': 1, 'moved': 2, 'moved+dup': 2, 'plain': 3} of {'moved+dup': 20, 'plain': 32, 'moved': 16, '+dup': 28}
+  40M mem          table_top32_ret    {'+dup': 2, 'moved': 2, 'moved+dup': 0, 'plain': 2} of {'moved+dup': 20, 'plain': 32, 'moved': 16, '+dup': 28}
+
+peak VRAM GB (frozen): {'10M P5 (qreset)': [0.77, 0.77, 0.77], '40M mem': [1.37, 1.37, 1.38]}

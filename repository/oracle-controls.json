@@ -1,0 +1,192 @@
+{
+ "hidden_controls": {
+  "gold_pass": 128,
+  "swapped_pass": 0
+ },
+ "clusters": {
+  "click": 2,
+  "fsspec": 4,
+  "jinja2": 2,
+  "mpmath": 7,
+  "networkx": 6,
+  "pygments": 3,
+  "requests": 1,
+  "rich": 1,
+  "sympy": 6,
+  "ajv": 8,
+  "effect": 8,
+  "rxjs": 8,
+  "zod": 8
+ },
+ "arms": {
+  "none": {
+   "item_resolution": [
+    0.3984375,
+    0.34328358208955223,
+    0.45283018867924524
+   ],
+   "item_edit": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "pair_resolution": [
+    0.09375,
+    0.057971014492753624,
+    0.14705882352941177
+   ],
+   "pair_edit": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "pair_joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "counts": {
+    "item_resolution": 51,
+    "item_edit": 0,
+    "pair_resolution": 6,
+    "pair_edit": 0,
+    "pair_joint": 0
+   },
+   "free_resolution_correct": 50,
+   "opposite_resolution": 55,
+   "unchanged_pair_resolution": 33,
+   "vs_none": {
+    "changed_resolution": 0,
+    "changed_edit": 0,
+    "mean_digit_logits_l2": 0.0
+   },
+   "language": {
+    "py": [
+     2,
+     0
+    ],
+    "ts": [
+     4,
+     0
+    ]
+   }
+  },
+  "gold_source": {
+   "item_resolution": [
+    0.390625,
+    0.3214285714285714,
+    0.45333333333333337
+   ],
+   "item_edit": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "pair_resolution": [
+    0.125,
+    0.05405405405405406,
+    0.18840579710144928
+   ],
+   "pair_edit": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "pair_joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "counts": {
+    "item_resolution": 50,
+    "item_edit": 0,
+    "pair_resolution": 8,
+    "pair_edit": 0,
+    "pair_joint": 0
+   },
+   "free_resolution_correct": 43,
+   "opposite_resolution": 57,
+   "unchanged_pair_resolution": 29,
+   "vs_none": {
+    "changed_resolution": 50,
+    "changed_edit": 119,
+    "mean_digit_logits_l2": 1.7004455755395724
+   },
+   "language": {
+    "py": [
+     5,
+     0
+    ],
+    "ts": [
+     3,
+     0
+    ]
+   }
+  },
+  "gold_h8": {
+   "item_resolution": [
+    0.3125,
+    0.21875,
+    0.3840579710144928
+   ],
+   "item_edit": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "pair_resolution": [
+    0.09375,
+    0.03225806451612903,
+    0.15492957746478875
+   ],
+   "pair_edit": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "pair_joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "counts": {
+    "item_resolution": 40,
+    "item_edit": 0,
+    "pair_resolution": 6,
+    "pair_edit": 0,
+    "pair_joint": 0
+   },
+   "free_resolution_correct": 29,
+   "opposite_resolution": 41,
+   "unchanged_pair_resolution": 34,
+   "vs_none": {
+    "changed_resolution": 58,
+    "changed_edit": 108,
+    "mean_digit_logits_l2": 3.4759663156479643
+   },
+   "language": {
+    "py": [
+     4,
+     0
+    ],
+    "ts": [
+     2,
+     0
+    ]
+   }
+  }
+ },
+ "paired_edit_differences": {
+  "gold_source minus none": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "gold_source minus gold_h8": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hoeffding_upper_margin": 0.38815495567777736
+}

@@ -1,0 +1,26 @@
+{
+ "vocab": 8192,
+ "same_model": true,
+ "gate": {
+  "code_tokens": 1606038,
+  "tokens_mixing_letters_with_other": 141
+ },
+ "rate": {
+  "python": {
+   "chars": 4017476,
+   "wisp": 2.993,
+   "split8k_code": 2.501,
+   "tokens_vs_wisp": 1.196
+  },
+  "fineweb": {
+   "chars": 5457095,
+   "wisp": 3.702,
+   "split8k_prose": 3.631,
+   "tokens_vs_wisp": 1.02
+  }
+ },
+ "roundtrip": {
+  "python_600_files": true,
+  "fineweb": true
+ }
+}

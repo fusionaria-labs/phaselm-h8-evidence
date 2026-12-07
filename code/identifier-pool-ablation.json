@@ -1,0 +1,3830 @@
+{
+ "panel_rows": 1156,
+ "runs": {
+  "untrained": {
+   "name_pool": 1,
+   "weights": 10006996,
+   "families": {
+    "unrelated": {
+     "one call": {
+      "items": 128,
+      "right": 0,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 0,
+      "in_card": 0,
+      "mean_margin": -0.32,
+      "overlap": {
+       "sib_overlap": [
+        0.952,
+        0.023
+       ],
+       "unrelated_overlap": [
+        0.954,
+        0.031
+       ],
+       "aim_own": [
+        0.041,
+        0.03
+       ],
+       "aim_sib": [
+        0.041,
+        0.029
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 0,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 0,
+      "in_card": 0,
+      "mean_margin": -0.35,
+      "overlap": {
+       "sib_overlap": [
+        0.952,
+        0.023
+       ],
+       "unrelated_overlap": [
+        0.954,
+        0.031
+       ],
+       "aim_own": [
+        0.041,
+        0.03
+       ],
+       "aim_sib": [
+        0.041,
+        0.029
+       ]
+      }
+     }
+    },
+    "last": {
+     "one call": {
+      "items": 128,
+      "right": 0,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 0,
+      "in_card": 0,
+      "mean_margin": -0.27,
+      "overlap": {
+       "sib_overlap": [
+        1.0,
+        0.027
+       ],
+       "unrelated_overlap": [
+        0.954,
+        0.025
+       ],
+       "aim_own": [
+        0.04,
+        0.031
+       ],
+       "aim_sib": [
+        0.04,
+        0.031
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 0,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 0,
+      "in_card": 0,
+      "mean_margin": -0.3,
+      "overlap": {
+       "sib_overlap": [
+        1.0,
+        0.027
+       ],
+       "unrelated_overlap": [
+        0.954,
+        0.025
+       ],
+       "aim_own": [
+        0.04,
+        0.031
+       ],
+       "aim_sib": [
+        0.04,
+        0.031
+       ]
+      }
+     }
+    },
+    "first": {
+     "one call": {
+      "items": 128,
+      "right": 0,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 0,
+      "in_card": 0,
+      "mean_margin": -0.16,
+      "overlap": {
+       "sib_overlap": [
+        1.0,
+        1.0
+       ],
+       "unrelated_overlap": [
+        0.954,
+        0.029
+       ],
+       "aim_own": [
+        0.04,
+        0.031
+       ],
+       "aim_sib": [
+        0.04,
+        0.031
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 0,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 0,
+      "in_card": 0,
+      "mean_margin": -0.2,
+      "overlap": {
+       "sib_overlap": [
+        1.0,
+        1.0
+       ],
+       "unrelated_overlap": [
+        0.954,
+        0.029
+       ],
+       "aim_own": [
+        0.04,
+        0.031
+       ],
+       "aim_sib": [
+        0.04,
+        0.031
+       ]
+      }
+     }
+    },
+    "middle": {
+     "one call": {
+      "items": 128,
+      "right": 0,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 0,
+      "in_card": 0,
+      "mean_margin": -0.23,
+      "overlap": {
+       "sib_overlap": [
+        0.954,
+        1.0
+       ],
+       "unrelated_overlap": [
+        0.954,
+        0.027
+       ],
+       "aim_own": [
+        0.041,
+        0.031
+       ],
+       "aim_sib": [
+        0.041,
+        0.031
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 0,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 0,
+      "in_card": 0,
+      "mean_margin": -0.26,
+      "overlap": {
+       "sib_overlap": [
+        0.954,
+        1.0
+       ],
+       "unrelated_overlap": [
+        0.954,
+        0.027
+       ],
+       "aim_own": [
+        0.041,
+        0.031
+       ],
+       "aim_sib": [
+        0.041,
+        0.031
+       ]
+      }
+     }
+    },
+    "order": {
+     "one call": {
+      "items": 128,
+      "right": 0,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 0,
+      "in_card": 0,
+      "mean_margin": -0.26,
+      "overlap": {
+       "sib_overlap": [
+        0.955,
+        1.0
+       ],
+       "unrelated_overlap": [
+        0.956,
+        0.026
+       ],
+       "aim_own": [
+        0.04,
+        0.027
+       ],
+       "aim_sib": [
+        0.04,
+        0.027
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 0,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 0,
+      "in_card": 0,
+      "mean_margin": -0.29,
+      "overlap": {
+       "sib_overlap": [
+        0.955,
+        1.0
+       ],
+       "unrelated_overlap": [
+        0.956,
+        0.026
+       ],
+       "aim_own": [
+        0.04,
+        0.027
+       ],
+       "aim_sib": [
+        0.04,
+        0.027
+       ]
+      }
+     }
+    },
+    "prefix": {
+     "one call": {
+      "items": 128,
+      "right": 0,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 0,
+      "in_card": 0,
+      "mean_margin": -0.25,
+      "overlap": {
+       "sib_overlap": [
+        0.95,
+        0.028
+       ],
+       "unrelated_overlap": [
+        0.954,
+        0.024
+       ],
+       "aim_own": [
+        0.041,
+        0.034
+       ],
+       "aim_sib": [
+        0.041,
+        0.033
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 0,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 0,
+      "in_card": 0,
+      "mean_margin": -0.31,
+      "overlap": {
+       "sib_overlap": [
+        0.95,
+        0.028
+       ],
+       "unrelated_overlap": [
+        0.954,
+        0.024
+       ],
+       "aim_own": [
+        0.041,
+        0.034
+       ],
+       "aim_sib": [
+        0.041,
+        0.033
+       ]
+      }
+     }
+    },
+    "camel": {
+     "one call": {
+      "items": 128,
+      "right": 0,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 0,
+      "in_card": 0,
+      "mean_margin": -0.26,
+      "overlap": {
+       "sib_overlap": [
+        0.999,
+        0.027
+       ],
+       "unrelated_overlap": [
+        0.954,
+        0.028
+       ],
+       "aim_own": [
+        0.048,
+        0.051
+       ],
+       "aim_sib": [
+        0.048,
+        0.05
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 0,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 0,
+      "in_card": 0,
+      "mean_margin": -0.3,
+      "overlap": {
+       "sib_overlap": [
+        0.999,
+        0.027
+       ],
+       "unrelated_overlap": [
+        0.954,
+        0.028
+       ],
+       "aim_own": [
+        0.048,
+        0.051
+       ],
+       "aim_sib": [
+        0.048,
+        0.05
+       ]
+      }
+     }
+    },
+    "dotted": {
+     "one call": {
+      "items": 128,
+      "right": 0,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 0,
+      "in_card": 0,
+      "mean_margin": -0.22,
+      "overlap": {
+       "sib_overlap": [
+        0.952,
+        0.025
+       ],
+       "unrelated_overlap": [
+        0.954,
+        0.031
+       ],
+       "aim_own": [
+        0.04,
+        0.029
+       ],
+       "aim_sib": [
+        0.04,
+        0.028
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 0,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 0,
+      "in_card": 0,
+      "mean_margin": -0.25,
+      "overlap": {
+       "sib_overlap": [
+        0.952,
+        0.025
+       ],
+       "unrelated_overlap": [
+        0.954,
+        0.031
+       ],
+       "aim_own": [
+        0.04,
+        0.029
+       ],
+       "aim_sib": [
+        0.04,
+        0.028
+       ]
+      }
+     }
+    },
+    "short": {
+     "one call": {
+      "items": 128,
+      "right": 0,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 0,
+      "in_card": 0,
+      "mean_margin": -0.2,
+      "overlap": {
+       "sib_overlap": [
+        0.997,
+        0.028
+       ],
+       "unrelated_overlap": [
+        0.952,
+        0.026
+       ],
+       "aim_own": [
+        0.014,
+        0.035
+       ],
+       "aim_sib": [
+        0.014,
+        0.035
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 0,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 0,
+      "in_card": 0,
+      "mean_margin": -0.23,
+      "overlap": {
+       "sib_overlap": [
+        0.997,
+        0.028
+       ],
+       "unrelated_overlap": [
+        0.952,
+        0.026
+       ],
+       "aim_own": [
+        0.014,
+        0.035
+       ],
+       "aim_sib": [
+        0.014,
+        0.035
+       ]
+      }
+     }
+    },
+    "named:get_user_id/get_user_name": {
+     "one call": {
+      "items": 2,
+      "right": 0,
+      "pairs": 1,
+      "both_right": 0,
+      "sibling_answers": 0,
+      "in_card": 0,
+      "mean_margin": -0.27,
+      "overlap": {
+       "sib_overlap": [
+        1.0,
+        0.004
+       ],
+       "unrelated_overlap": [
+        0.951,
+        0.056
+       ],
+       "aim_own": [
+        0.04,
+        0.031
+       ],
+       "aim_sib": [
+        0.04,
+        0.031
+       ]
+      }
+     },
+     "memory only": {
+      "items": 2,
+      "right": 0,
+      "pairs": 1,
+      "both_right": 0,
+      "sibling_answers": 0,
+      "in_card": 0,
+      "mean_margin": -0.4,
+      "overlap": {
+       "sib_overlap": [
+        1.0,
+        0.004
+       ],
+       "unrelated_overlap": [
+        0.951,
+        0.056
+       ],
+       "aim_own": [
+        0.04,
+        0.031
+       ],
+       "aim_sib": [
+        0.04,
+        0.031
+       ]
+      }
+     }
+    },
+    "named:c/d asked as a.b.NAME": {
+     "one call": {
+      "items": 2,
+      "right": 0,
+      "pairs": 1,
+      "both_right": 0,
+      "sibling_answers": 0,
+      "in_card": 0,
+      "mean_margin": -0.3,
+      "overlap": {
+       "sib_overlap": [
+        0.996,
+        0.021
+       ],
+       "unrelated_overlap": [
+        0.951,
+        0.056
+       ],
+       "aim_own": [
+        0.014,
+        0.036
+       ],
+       "aim_sib": [
+        0.014,
+        0.036
+       ]
+      }
+     },
+     "memory only": {
+      "items": 2,
+      "right": 0,
+      "pairs": 1,
+      "both_right": 0,
+      "sibling_answers": 0,
+      "in_card": 0,
+      "mean_margin": -0.33,
+      "overlap": {
+       "sib_overlap": [
+        0.996,
+        0.021
+       ],
+       "unrelated_overlap": [
+        0.951,
+        0.056
+       ],
+       "aim_own": [
+        0.014,
+        0.036
+       ],
+       "aim_sib": [
+        0.014,
+        0.036
+       ]
+      }
+     }
+    }
+   },
+   "gate": {
+    "continuations_right": [
+     7576,
+     21564
+    ],
+    "starts_right": [
+     14104,
+     35712
+    ]
+   },
+   "mix_bias": [
+    -4.0,
+    -4.0,
+    -4.0
+   ]
+  },
+  "P5 base": {
+   "name_pool": 1,
+   "weights": 10006996,
+   "families": {
+    "unrelated": {
+     "one call": {
+      "items": 128,
+      "right": 1,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 0,
+      "in_card": 7,
+      "mean_margin": -1.14,
+      "overlap": {
+       "sib_overlap": [
+        0.5,
+        0.719
+       ],
+       "unrelated_overlap": [
+        0.448,
+        0.718
+       ],
+       "aim_own": [
+        0.014,
+        0.28
+       ],
+       "aim_sib": [
+        0.014,
+        0.264
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 3,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 2,
+      "in_card": 9,
+      "mean_margin": -1.13,
+      "overlap": {
+       "sib_overlap": [
+        0.5,
+        0.719
+       ],
+       "unrelated_overlap": [
+        0.448,
+        0.718
+       ],
+       "aim_own": [
+        0.018,
+        0.206
+       ],
+       "aim_sib": [
+        0.018,
+        0.194
+       ]
+      }
+     }
+    },
+    "last": {
+     "one call": {
+      "items": 128,
+      "right": 1,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 3,
+      "in_card": 13,
+      "mean_margin": -1.2,
+      "overlap": {
+       "sib_overlap": [
+        0.984,
+        0.914
+       ],
+       "unrelated_overlap": [
+        0.478,
+        0.711
+       ],
+       "aim_own": [
+        0.013,
+        0.272
+       ],
+       "aim_sib": [
+        0.013,
+        0.269
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 1,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 3,
+      "in_card": 13,
+      "mean_margin": -1.22,
+      "overlap": {
+       "sib_overlap": [
+        0.984,
+        0.914
+       ],
+       "unrelated_overlap": [
+        0.478,
+        0.711
+       ],
+       "aim_own": [
+        0.016,
+        0.201
+       ],
+       "aim_sib": [
+        0.016,
+        0.198
+       ]
+      }
+     }
+    },
+    "first": {
+     "one call": {
+      "items": 128,
+      "right": 0,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 0,
+      "in_card": 4,
+      "mean_margin": -1.17,
+      "overlap": {
+       "sib_overlap": [
+        0.983,
+        0.821
+       ],
+       "unrelated_overlap": [
+        0.466,
+        0.715
+       ],
+       "aim_own": [
+        0.014,
+        0.283
+       ],
+       "aim_sib": [
+        0.014,
+        0.281
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 3,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 3,
+      "in_card": 12,
+      "mean_margin": -1.27,
+      "overlap": {
+       "sib_overlap": [
+        0.983,
+        0.821
+       ],
+       "unrelated_overlap": [
+        0.466,
+        0.715
+       ],
+       "aim_own": [
+        0.018,
+        0.214
+       ],
+       "aim_sib": [
+        0.018,
+        0.213
+       ]
+      }
+     }
+    },
+    "middle": {
+     "one call": {
+      "items": 128,
+      "right": 1,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 1,
+      "in_card": 10,
+      "mean_margin": -1.43,
+      "overlap": {
+       "sib_overlap": [
+        0.469,
+        0.82
+       ],
+       "unrelated_overlap": [
+        0.472,
+        0.735
+       ],
+       "aim_own": [
+        0.013,
+        0.25
+       ],
+       "aim_sib": [
+        0.013,
+        0.242
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 3,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 3,
+      "in_card": 16,
+      "mean_margin": -1.5,
+      "overlap": {
+       "sib_overlap": [
+        0.469,
+        0.82
+       ],
+       "unrelated_overlap": [
+        0.472,
+        0.735
+       ],
+       "aim_own": [
+        0.016,
+        0.187
+       ],
+       "aim_sib": [
+        0.015,
+        0.181
+       ]
+      }
+     }
+    },
+    "order": {
+     "one call": {
+      "items": 128,
+      "right": 4,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 4,
+      "in_card": 10,
+      "mean_margin": -1.34,
+      "overlap": {
+       "sib_overlap": [
+        0.531,
+        0.894
+       ],
+       "unrelated_overlap": [
+        0.454,
+        0.709
+       ],
+       "aim_own": [
+        0.014,
+        0.268
+       ],
+       "aim_sib": [
+        0.014,
+        0.268
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 5,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 5,
+      "in_card": 15,
+      "mean_margin": -1.36,
+      "overlap": {
+       "sib_overlap": [
+        0.531,
+        0.894
+       ],
+       "unrelated_overlap": [
+        0.454,
+        0.709
+       ],
+       "aim_own": [
+        0.018,
+        0.198
+       ],
+       "aim_sib": [
+        0.018,
+        0.198
+       ]
+      }
+     }
+    },
+    "prefix": {
+     "one call": {
+      "items": 128,
+      "right": 8,
+      "pairs": 64,
+      "both_right": 1,
+      "sibling_answers": 3,
+      "in_card": 14,
+      "mean_margin": -1.17,
+      "overlap": {
+       "sib_overlap": [
+        0.492,
+        0.714
+       ],
+       "unrelated_overlap": [
+        0.476,
+        0.725
+       ],
+       "aim_own": [
+        0.02,
+        0.325
+       ],
+       "aim_sib": [
+        0.02,
+        0.367
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 14,
+      "pairs": 64,
+      "both_right": 1,
+      "sibling_answers": 10,
+      "in_card": 29,
+      "mean_margin": -1.25,
+      "overlap": {
+       "sib_overlap": [
+        0.492,
+        0.714
+       ],
+       "unrelated_overlap": [
+        0.476,
+        0.725
+       ],
+       "aim_own": [
+        0.025,
+        0.234
+       ],
+       "aim_sib": [
+        0.025,
+        0.284
+       ]
+      }
+     }
+    },
+    "camel": {
+     "one call": {
+      "items": 128,
+      "right": 15,
+      "pairs": 64,
+      "both_right": 1,
+      "sibling_answers": 10,
+      "in_card": 40,
+      "mean_margin": -1.26,
+      "overlap": {
+       "sib_overlap": [
+        0.991,
+        0.839
+       ],
+       "unrelated_overlap": [
+        0.487,
+        0.726
+       ],
+       "aim_own": [
+        0.048,
+        0.17
+       ],
+       "aim_sib": [
+        0.048,
+        0.166
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 13,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 10,
+      "in_card": 43,
+      "mean_margin": -1.31,
+      "overlap": {
+       "sib_overlap": [
+        0.991,
+        0.839
+       ],
+       "unrelated_overlap": [
+        0.487,
+        0.726
+       ],
+       "aim_own": [
+        0.055,
+        0.126
+       ],
+       "aim_sib": [
+        0.055,
+        0.123
+       ]
+      }
+     }
+    },
+    "dotted": {
+     "one call": {
+      "items": 128,
+      "right": 1,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 0,
+      "in_card": 2,
+      "mean_margin": -1.34,
+      "overlap": {
+       "sib_overlap": [
+        0.462,
+        0.73
+       ],
+       "unrelated_overlap": [
+        0.45,
+        0.713
+       ],
+       "aim_own": [
+        0.013,
+        0.251
+       ],
+       "aim_sib": [
+        0.013,
+        0.228
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 0,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 0,
+      "in_card": 1,
+      "mean_margin": -1.46,
+      "overlap": {
+       "sib_overlap": [
+        0.462,
+        0.73
+       ],
+       "unrelated_overlap": [
+        0.45,
+        0.713
+       ],
+       "aim_own": [
+        0.015,
+        0.197
+       ],
+       "aim_sib": [
+        0.015,
+        0.179
+       ]
+      }
+     }
+    },
+    "short": {
+     "one call": {
+      "items": 128,
+      "right": 10,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 8,
+      "in_card": 41,
+      "mean_margin": -1.51,
+      "overlap": {
+       "sib_overlap": [
+        0.934,
+        0.761
+       ],
+       "unrelated_overlap": [
+        0.482,
+        0.741
+       ],
+       "aim_own": [
+        0.027,
+        0.287
+       ],
+       "aim_sib": [
+        0.027,
+        0.292
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 8,
+      "pairs": 64,
+      "both_right": 0,
+      "sibling_answers": 8,
+      "in_card": 33,
+      "mean_margin": -1.7,
+      "overlap": {
+       "sib_overlap": [
+        0.934,
+        0.761
+       ],
+       "unrelated_overlap": [
+        0.482,
+        0.741
+       ],
+       "aim_own": [
+        0.028,
+        0.227
+       ],
+       "aim_sib": [
+        0.027,
+        0.233
+       ]
+      }
+     }
+    },
+    "named:get_user_id/get_user_name": {
+     "one call": {
+      "items": 2,
+      "right": 0,
+      "pairs": 1,
+      "both_right": 0,
+      "sibling_answers": 0,
+      "in_card": 0,
+      "mean_margin": -0.25,
+      "overlap": {
+       "sib_overlap": [
+        0.992,
+        0.91
+       ],
+       "unrelated_overlap": [
+        0.602,
+        0.648
+       ],
+       "aim_own": [
+        0.025,
+        0.357
+       ],
+       "aim_sib": [
+        0.025,
+        0.361
+       ]
+      }
+     },
+     "memory only": {
+      "items": 2,
+      "right": 0,
+      "pairs": 1,
+      "both_right": 0,
+      "sibling_answers": 0,
+      "in_card": 0,
+      "mean_margin": -0.27,
+      "overlap": {
+       "sib_overlap": [
+        0.992,
+        0.91
+       ],
+       "unrelated_overlap": [
+        0.602,
+        0.648
+       ],
+       "aim_own": [
+        0.032,
+        0.257
+       ],
+       "aim_sib": [
+        0.032,
+        0.261
+       ]
+      }
+     }
+    },
+    "named:c/d asked as a.b.NAME": {
+     "one call": {
+      "items": 2,
+      "right": 0,
+      "pairs": 1,
+      "both_right": 0,
+      "sibling_answers": 0,
+      "in_card": 0,
+      "mean_margin": 0.01,
+      "overlap": {
+       "sib_overlap": [
+        0.945,
+        0.781
+       ],
+       "unrelated_overlap": [
+        0.619,
+        0.672
+       ],
+       "aim_own": [
+        0.014,
+        0.257
+       ],
+       "aim_sib": [
+        0.014,
+        0.274
+       ]
+      }
+     },
+     "memory only": {
+      "items": 2,
+      "right": 0,
+      "pairs": 1,
+      "both_right": 0,
+      "sibling_answers": 0,
+      "in_card": 0,
+      "mean_margin": -0.05,
+      "overlap": {
+       "sib_overlap": [
+        0.945,
+        0.781
+       ],
+       "unrelated_overlap": [
+        0.619,
+        0.672
+       ],
+       "aim_own": [
+        0.014,
+        0.165
+       ],
+       "aim_sib": [
+        0.015,
+        0.178
+       ]
+      }
+     }
+    }
+   },
+   "gate": {
+    "continuations_right": [
+     20408,
+     21564
+    ],
+    "starts_right": [
+     15432,
+     35712
+    ]
+   },
+   "mix_bias": [
+    -2.04,
+    -2.25,
+    -2.1
+   ]
+  },
+  "accumulator control": {
+   "name_pool": 1,
+   "weights": 10006996,
+   "families": {
+    "unrelated": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 13.27,
+      "overlap": {
+       "sib_overlap": [
+        0.058,
+        0.065
+       ],
+       "unrelated_overlap": [
+        0.038,
+        0.063
+       ],
+       "aim_own": [
+        0.018,
+        0.021
+       ],
+       "aim_sib": [
+        0.017,
+        0.014
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 11.16,
+      "overlap": {
+       "sib_overlap": [
+        0.058,
+        0.065
+       ],
+       "unrelated_overlap": [
+        0.038,
+        0.063
+       ],
+       "aim_own": [
+        0.023,
+        0.019
+       ],
+       "aim_sib": [
+        0.022,
+        0.013
+       ]
+      }
+     }
+    },
+    "last": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 11.66,
+      "overlap": {
+       "sib_overlap": [
+        0.99,
+        0.076
+       ],
+       "unrelated_overlap": [
+        0.048,
+        0.053
+       ],
+       "aim_own": [
+        0.016,
+        0.017
+       ],
+       "aim_sib": [
+        0.016,
+        0.017
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 10.15,
+      "overlap": {
+       "sib_overlap": [
+        0.99,
+        0.076
+       ],
+       "unrelated_overlap": [
+        0.048,
+        0.053
+       ],
+       "aim_own": [
+        0.021,
+        0.016
+       ],
+       "aim_sib": [
+        0.021,
+        0.016
+       ]
+      }
+     }
+    },
+    "first": {
+     "one call": {
+      "items": 128,
+      "right": 112,
+      "pairs": 64,
+      "both_right": 48,
+      "sibling_answers": 16,
+      "in_card": 128,
+      "mean_margin": 3.19,
+      "overlap": {
+       "sib_overlap": [
+        0.543,
+        0.058
+       ],
+       "unrelated_overlap": [
+        0.045,
+        0.057
+       ],
+       "aim_own": [
+        0.016,
+        0.016
+       ],
+       "aim_sib": [
+        0.016,
+        0.015
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 98,
+      "pairs": 64,
+      "both_right": 34,
+      "sibling_answers": 30,
+      "in_card": 128,
+      "mean_margin": 2.47,
+      "overlap": {
+       "sib_overlap": [
+        0.543,
+        0.058
+       ],
+       "unrelated_overlap": [
+        0.045,
+        0.057
+       ],
+       "aim_own": [
+        0.021,
+        0.016
+       ],
+       "aim_sib": [
+        0.021,
+        0.015
+       ]
+      }
+     }
+    },
+    "middle": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 10.92,
+      "overlap": {
+       "sib_overlap": [
+        0.069,
+        0.07
+       ],
+       "unrelated_overlap": [
+        0.044,
+        0.06
+       ],
+       "aim_own": [
+        0.016,
+        0.022
+       ],
+       "aim_sib": [
+        0.015,
+        0.018
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 9.44,
+      "overlap": {
+       "sib_overlap": [
+        0.069,
+        0.07
+       ],
+       "unrelated_overlap": [
+        0.044,
+        0.06
+       ],
+       "aim_own": [
+        0.02,
+        0.021
+       ],
+       "aim_sib": [
+        0.019,
+        0.017
+       ]
+      }
+     }
+    },
+    "order": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 7.5,
+      "overlap": {
+       "sib_overlap": [
+        0.317,
+        0.085
+       ],
+       "unrelated_overlap": [
+        0.037,
+        0.065
+       ],
+       "aim_own": [
+        0.017,
+        0.02
+       ],
+       "aim_sib": [
+        0.017,
+        0.021
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 127,
+      "pairs": 64,
+      "both_right": 63,
+      "sibling_answers": 1,
+      "in_card": 128,
+      "mean_margin": 6.64,
+      "overlap": {
+       "sib_overlap": [
+        0.317,
+        0.085
+       ],
+       "unrelated_overlap": [
+        0.037,
+        0.065
+       ],
+       "aim_own": [
+        0.023,
+        0.019
+       ],
+       "aim_sib": [
+        0.022,
+        0.02
+       ]
+      }
+     }
+    },
+    "prefix": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 9.42,
+      "overlap": {
+       "sib_overlap": [
+        0.075,
+        0.058
+       ],
+       "unrelated_overlap": [
+        0.046,
+        0.055
+       ],
+       "aim_own": [
+        0.015,
+        0.018
+       ],
+       "aim_sib": [
+        0.015,
+        0.02
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 127,
+      "pairs": 64,
+      "both_right": 63,
+      "sibling_answers": 1,
+      "in_card": 128,
+      "mean_margin": 8.09,
+      "overlap": {
+       "sib_overlap": [
+        0.075,
+        0.058
+       ],
+       "unrelated_overlap": [
+        0.046,
+        0.055
+       ],
+       "aim_own": [
+        0.019,
+        0.017
+       ],
+       "aim_sib": [
+        0.019,
+        0.019
+       ]
+      }
+     }
+    },
+    "camel": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 12.53,
+      "overlap": {
+       "sib_overlap": [
+        0.988,
+        0.336
+       ],
+       "unrelated_overlap": [
+        0.046,
+        0.058
+       ],
+       "aim_own": [
+        0.04,
+        0.039
+       ],
+       "aim_sib": [
+        0.04,
+        0.036
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 10.26,
+      "overlap": {
+       "sib_overlap": [
+        0.988,
+        0.336
+       ],
+       "unrelated_overlap": [
+        0.046,
+        0.058
+       ],
+       "aim_own": [
+        0.048,
+        0.036
+       ],
+       "aim_sib": [
+        0.048,
+        0.033
+       ]
+      }
+     }
+    },
+    "dotted": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 12.8,
+      "overlap": {
+       "sib_overlap": [
+        0.046,
+        0.069
+       ],
+       "unrelated_overlap": [
+        0.041,
+        0.061
+       ],
+       "aim_own": [
+        0.016,
+        0.021
+       ],
+       "aim_sib": [
+        0.015,
+        0.014
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 11.7,
+      "overlap": {
+       "sib_overlap": [
+        0.046,
+        0.069
+       ],
+       "unrelated_overlap": [
+        0.041,
+        0.061
+       ],
+       "aim_own": [
+        0.019,
+        0.02
+       ],
+       "aim_sib": [
+        0.018,
+        0.014
+       ]
+      }
+     }
+    },
+    "short": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 8.39,
+      "overlap": {
+       "sib_overlap": [
+        0.752,
+        0.17
+       ],
+       "unrelated_overlap": [
+        0.05,
+        0.066
+       ],
+       "aim_own": [
+        0.063,
+        0.008
+       ],
+       "aim_sib": [
+        0.063,
+        0.008
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 126,
+      "pairs": 64,
+      "both_right": 62,
+      "sibling_answers": 1,
+      "in_card": 127,
+      "mean_margin": 6.69,
+      "overlap": {
+       "sib_overlap": [
+        0.752,
+        0.17
+       ],
+       "unrelated_overlap": [
+        0.05,
+        0.066
+       ],
+       "aim_own": [
+        0.067,
+        0.009
+       ],
+       "aim_sib": [
+        0.067,
+        0.009
+       ]
+      }
+     }
+    },
+    "named:get_user_id/get_user_name": {
+     "one call": {
+      "items": 2,
+      "right": 2,
+      "pairs": 1,
+      "both_right": 1,
+      "sibling_answers": 0,
+      "in_card": 2,
+      "mean_margin": 13.91,
+      "overlap": {
+       "sib_overlap": [
+        0.984,
+        0.006
+       ],
+       "unrelated_overlap": [
+        0.049,
+        0.025
+       ],
+       "aim_own": [
+        0.025,
+        0.009
+       ],
+       "aim_sib": [
+        0.025,
+        0.017
+       ]
+      }
+     },
+     "memory only": {
+      "items": 2,
+      "right": 2,
+      "pairs": 1,
+      "both_right": 1,
+      "sibling_answers": 0,
+      "in_card": 2,
+      "mean_margin": 13.96,
+      "overlap": {
+       "sib_overlap": [
+        0.984,
+        0.006
+       ],
+       "unrelated_overlap": [
+        0.049,
+        0.025
+       ],
+       "aim_own": [
+        0.034,
+        0.009
+       ],
+       "aim_sib": [
+        0.034,
+        0.016
+       ]
+      }
+     }
+    },
+    "named:c/d asked as a.b.NAME": {
+     "one call": {
+      "items": 2,
+      "right": 2,
+      "pairs": 1,
+      "both_right": 1,
+      "sibling_answers": 0,
+      "in_card": 2,
+      "mean_margin": 4.13,
+      "overlap": {
+       "sib_overlap": [
+        0.664,
+        0.021
+       ],
+       "unrelated_overlap": [
+        0.047,
+        0.023
+       ],
+       "aim_own": [
+        0.039,
+        0.013
+       ],
+       "aim_sib": [
+        0.039,
+        0.019
+       ]
+      }
+     },
+     "memory only": {
+      "items": 2,
+      "right": 2,
+      "pairs": 1,
+      "both_right": 1,
+      "sibling_answers": 0,
+      "in_card": 2,
+      "mean_margin": 3.66,
+      "overlap": {
+       "sib_overlap": [
+        0.664,
+        0.021
+       ],
+       "unrelated_overlap": [
+        0.047,
+        0.023
+       ],
+       "aim_own": [
+        0.038,
+        0.014
+       ],
+       "aim_sib": [
+        0.039,
+        0.019
+       ]
+      }
+     }
+    }
+   },
+   "gate": {
+    "continuations_right": [
+     20408,
+     21564
+    ],
+    "starts_right": [
+     13232,
+     35712
+    ]
+   },
+   "mix_bias": [
+    -2.04,
+    -2.26,
+    -2.09
+   ]
+  },
+  "commuting twin": {
+   "name_pool": 4,
+   "weights": 10451291,
+   "families": {
+    "unrelated": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 13.65,
+      "overlap": {
+       "sib_overlap": [
+        0.047,
+        0.194
+       ],
+       "unrelated_overlap": [
+        0.033,
+        0.185
+       ],
+       "aim_own": [
+        0.027,
+        0.073
+       ],
+       "aim_sib": [
+        0.023,
+        0.02
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 11.99,
+      "overlap": {
+       "sib_overlap": [
+        0.047,
+        0.194
+       ],
+       "unrelated_overlap": [
+        0.033,
+        0.185
+       ],
+       "aim_own": [
+        0.03,
+        0.069
+       ],
+       "aim_sib": [
+        0.026,
+        0.019
+       ]
+      }
+     }
+    },
+    "last": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 13.17,
+      "overlap": {
+       "sib_overlap": [
+        0.994,
+        0.464
+       ],
+       "unrelated_overlap": [
+        0.041,
+        0.18
+       ],
+       "aim_own": [
+        0.027,
+        0.068
+       ],
+       "aim_sib": [
+        0.027,
+        0.047
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 11.8,
+      "overlap": {
+       "sib_overlap": [
+        0.994,
+        0.464
+       ],
+       "unrelated_overlap": [
+        0.041,
+        0.18
+       ],
+       "aim_own": [
+        0.03,
+        0.064
+       ],
+       "aim_sib": [
+        0.03,
+        0.044
+       ]
+      }
+     }
+    },
+    "first": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 12.22,
+      "overlap": {
+       "sib_overlap": [
+        0.225,
+        0.305
+       ],
+       "unrelated_overlap": [
+        0.04,
+        0.185
+       ],
+       "aim_own": [
+        0.026,
+        0.07
+       ],
+       "aim_sib": [
+        0.023,
+        0.03
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 126,
+      "pairs": 64,
+      "both_right": 62,
+      "sibling_answers": 2,
+      "in_card": 128,
+      "mean_margin": 10.82,
+      "overlap": {
+       "sib_overlap": [
+        0.225,
+        0.305
+       ],
+       "unrelated_overlap": [
+        0.04,
+        0.185
+       ],
+       "aim_own": [
+        0.029,
+        0.066
+       ],
+       "aim_sib": [
+        0.025,
+        0.029
+       ]
+      }
+     }
+    },
+    "middle": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 9.65,
+      "overlap": {
+       "sib_overlap": [
+        0.117,
+        0.396
+       ],
+       "unrelated_overlap": [
+        0.039,
+        0.188
+       ],
+       "aim_own": [
+        0.026,
+        0.081
+       ],
+       "aim_sib": [
+        0.025,
+        0.05
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 8.63,
+      "overlap": {
+       "sib_overlap": [
+        0.117,
+        0.396
+       ],
+       "unrelated_overlap": [
+        0.039,
+        0.188
+       ],
+       "aim_own": [
+        0.03,
+        0.077
+       ],
+       "aim_sib": [
+        0.028,
+        0.048
+       ]
+      }
+     }
+    },
+    "order": {
+     "one call": {
+      "items": 128,
+      "right": 100,
+      "pairs": 64,
+      "both_right": 36,
+      "sibling_answers": 28,
+      "in_card": 128,
+      "mean_margin": 1.8,
+      "overlap": {
+       "sib_overlap": [
+        0.468,
+        0.574
+       ],
+       "unrelated_overlap": [
+        0.04,
+        0.183
+       ],
+       "aim_own": [
+        0.044,
+        0.075
+       ],
+       "aim_sib": [
+        0.044,
+        0.076
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 88,
+      "pairs": 64,
+      "both_right": 24,
+      "sibling_answers": 40,
+      "in_card": 128,
+      "mean_margin": 1.61,
+      "overlap": {
+       "sib_overlap": [
+        0.468,
+        0.574
+       ],
+       "unrelated_overlap": [
+        0.04,
+        0.183
+       ],
+       "aim_own": [
+        0.05,
+        0.068
+       ],
+       "aim_sib": [
+        0.05,
+        0.07
+       ]
+      }
+     }
+    },
+    "prefix": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 12.21,
+      "overlap": {
+       "sib_overlap": [
+        0.168,
+        0.403
+       ],
+       "unrelated_overlap": [
+        0.034,
+        0.173
+       ],
+       "aim_own": [
+        0.022,
+        0.102
+       ],
+       "aim_sib": [
+        0.022,
+        0.137
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 10.76,
+      "overlap": {
+       "sib_overlap": [
+        0.168,
+        0.403
+       ],
+       "unrelated_overlap": [
+        0.034,
+        0.173
+       ],
+       "aim_own": [
+        0.024,
+        0.097
+       ],
+       "aim_sib": [
+        0.024,
+        0.13
+       ]
+      }
+     }
+    },
+    "camel": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 12.92,
+      "overlap": {
+       "sib_overlap": [
+        0.995,
+        0.522
+       ],
+       "unrelated_overlap": [
+        0.049,
+        0.203
+       ],
+       "aim_own": [
+        0.041,
+        0.107
+       ],
+       "aim_sib": [
+        0.041,
+        0.063
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 11.6,
+      "overlap": {
+       "sib_overlap": [
+        0.995,
+        0.522
+       ],
+       "unrelated_overlap": [
+        0.049,
+        0.203
+       ],
+       "aim_own": [
+        0.047,
+        0.102
+       ],
+       "aim_sib": [
+        0.047,
+        0.059
+       ]
+      }
+     }
+    },
+    "dotted": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 13.85,
+      "overlap": {
+       "sib_overlap": [
+        0.039,
+        0.187
+       ],
+       "unrelated_overlap": [
+        0.04,
+        0.168
+       ],
+       "aim_own": [
+        0.024,
+        0.06
+       ],
+       "aim_sib": [
+        0.021,
+        0.012
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 13.11,
+      "overlap": {
+       "sib_overlap": [
+        0.039,
+        0.187
+       ],
+       "unrelated_overlap": [
+        0.04,
+        0.168
+       ],
+       "aim_own": [
+        0.028,
+        0.057
+       ],
+       "aim_sib": [
+        0.023,
+        0.012
+       ]
+      }
+     }
+    },
+    "short": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 10.63,
+      "overlap": {
+       "sib_overlap": [
+        0.895,
+        0.482
+       ],
+       "unrelated_overlap": [
+        0.039,
+        0.197
+       ],
+       "aim_own": [
+        0.032,
+        0.008
+       ],
+       "aim_sib": [
+        0.032,
+        0.007
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 9.65,
+      "overlap": {
+       "sib_overlap": [
+        0.895,
+        0.482
+       ],
+       "unrelated_overlap": [
+        0.039,
+        0.197
+       ],
+       "aim_own": [
+        0.036,
+        0.008
+       ],
+       "aim_sib": [
+        0.036,
+        0.007
+       ]
+      }
+     }
+    },
+    "named:get_user_id/get_user_name": {
+     "one call": {
+      "items": 2,
+      "right": 2,
+      "pairs": 1,
+      "both_right": 1,
+      "sibling_answers": 0,
+      "in_card": 2,
+      "mean_margin": 13.88,
+      "overlap": {
+       "sib_overlap": [
+        0.99,
+        0.517
+       ],
+       "unrelated_overlap": [
+        0.023,
+        0.082
+       ],
+       "aim_own": [
+        0.021,
+        0.116
+       ],
+       "aim_sib": [
+        0.021,
+        0.117
+       ]
+      }
+     },
+     "memory only": {
+      "items": 2,
+      "right": 2,
+      "pairs": 1,
+      "both_right": 1,
+      "sibling_answers": 0,
+      "in_card": 2,
+      "mean_margin": 13.79,
+      "overlap": {
+       "sib_overlap": [
+        0.99,
+        0.517
+       ],
+       "unrelated_overlap": [
+        0.023,
+        0.082
+       ],
+       "aim_own": [
+        0.028,
+        0.107
+       ],
+       "aim_sib": [
+        0.028,
+        0.108
+       ]
+      }
+     }
+    },
+    "named:c/d asked as a.b.NAME": {
+     "one call": {
+      "items": 2,
+      "right": 2,
+      "pairs": 1,
+      "both_right": 1,
+      "sibling_answers": 0,
+      "in_card": 2,
+      "mean_margin": 4.08,
+      "overlap": {
+       "sib_overlap": [
+        0.861,
+        0.296
+       ],
+       "unrelated_overlap": [
+        0.019,
+        0.076
+       ],
+       "aim_own": [
+        0.02,
+        0.02
+       ],
+       "aim_sib": [
+        0.02,
+        0.022
+       ]
+      }
+     },
+     "memory only": {
+      "items": 2,
+      "right": 2,
+      "pairs": 1,
+      "both_right": 1,
+      "sibling_answers": 0,
+      "in_card": 2,
+      "mean_margin": 3.83,
+      "overlap": {
+       "sib_overlap": [
+        0.861,
+        0.296
+       ],
+       "unrelated_overlap": [
+        0.019,
+        0.076
+       ],
+       "aim_own": [
+        0.021,
+        0.019
+       ],
+       "aim_sib": [
+        0.021,
+        0.021
+       ]
+      }
+     }
+    }
+   },
+   "gate": {
+    "continuations_right": [
+     21462,
+     21564
+    ],
+    "starts_right": [
+     35712,
+     35712
+    ]
+   },
+   "mix_bias": [
+    -2.1,
+    -2.28,
+    -2.1,
+    -0.02
+   ]
+  },
+  "non-commuting": {
+   "name_pool": 3,
+   "weights": 10451291,
+   "families": {
+    "unrelated": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 15.48,
+      "overlap": {
+       "sib_overlap": [
+        0.075,
+        0.189
+       ],
+       "unrelated_overlap": [
+        0.087,
+        0.193
+       ],
+       "aim_own": [
+        0.013,
+        0.026
+       ],
+       "aim_sib": [
+        0.012,
+        0.007
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 13.81,
+      "overlap": {
+       "sib_overlap": [
+        0.075,
+        0.189
+       ],
+       "unrelated_overlap": [
+        0.087,
+        0.193
+       ],
+       "aim_own": [
+        0.015,
+        0.024
+       ],
+       "aim_sib": [
+        0.013,
+        0.006
+       ]
+      }
+     }
+    },
+    "last": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 14.37,
+      "overlap": {
+       "sib_overlap": [
+        0.99,
+        0.329
+       ],
+       "unrelated_overlap": [
+        0.085,
+        0.196
+       ],
+       "aim_own": [
+        0.011,
+        0.022
+       ],
+       "aim_sib": [
+        0.011,
+        0.019
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 13.03,
+      "overlap": {
+       "sib_overlap": [
+        0.99,
+        0.329
+       ],
+       "unrelated_overlap": [
+        0.085,
+        0.196
+       ],
+       "aim_own": [
+        0.012,
+        0.02
+       ],
+       "aim_sib": [
+        0.012,
+        0.017
+       ]
+      }
+     }
+    },
+    "first": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 14.9,
+      "overlap": {
+       "sib_overlap": [
+        0.218,
+        0.231
+       ],
+       "unrelated_overlap": [
+        0.093,
+        0.195
+       ],
+       "aim_own": [
+        0.015,
+        0.025
+       ],
+       "aim_sib": [
+        0.013,
+        0.01
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 13.37,
+      "overlap": {
+       "sib_overlap": [
+        0.218,
+        0.231
+       ],
+       "unrelated_overlap": [
+        0.093,
+        0.195
+       ],
+       "aim_own": [
+        0.017,
+        0.024
+       ],
+       "aim_sib": [
+        0.015,
+        0.01
+       ]
+      }
+     }
+    },
+    "middle": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 11.99,
+      "overlap": {
+       "sib_overlap": [
+        0.304,
+        0.329
+       ],
+       "unrelated_overlap": [
+        0.094,
+        0.188
+       ],
+       "aim_own": [
+        0.011,
+        0.026
+       ],
+       "aim_sib": [
+        0.011,
+        0.02
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 10.89,
+      "overlap": {
+       "sib_overlap": [
+        0.304,
+        0.329
+       ],
+       "unrelated_overlap": [
+        0.094,
+        0.188
+       ],
+       "aim_own": [
+        0.013,
+        0.024
+       ],
+       "aim_sib": [
+        0.013,
+        0.019
+       ]
+      }
+     }
+    },
+    "order": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 6.91,
+      "overlap": {
+       "sib_overlap": [
+        0.577,
+        0.368
+       ],
+       "unrelated_overlap": [
+        0.078,
+        0.186
+       ],
+       "aim_own": [
+        0.024,
+        0.039
+       ],
+       "aim_sib": [
+        0.023,
+        0.038
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 111,
+      "pairs": 64,
+      "both_right": 47,
+      "sibling_answers": 17,
+      "in_card": 128,
+      "mean_margin": 6.18,
+      "overlap": {
+       "sib_overlap": [
+        0.577,
+        0.368
+       ],
+       "unrelated_overlap": [
+        0.078,
+        0.186
+       ],
+       "aim_own": [
+        0.028,
+        0.036
+       ],
+       "aim_sib": [
+        0.027,
+        0.036
+       ]
+      }
+     }
+    },
+    "prefix": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 13.05,
+      "overlap": {
+       "sib_overlap": [
+        0.321,
+        0.283
+       ],
+       "unrelated_overlap": [
+        0.084,
+        0.181
+       ],
+       "aim_own": [
+        0.012,
+        0.027
+       ],
+       "aim_sib": [
+        0.012,
+        0.046
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 125,
+      "pairs": 64,
+      "both_right": 61,
+      "sibling_answers": 3,
+      "in_card": 128,
+      "mean_margin": 11.5,
+      "overlap": {
+       "sib_overlap": [
+        0.321,
+        0.283
+       ],
+       "unrelated_overlap": [
+        0.084,
+        0.181
+       ],
+       "aim_own": [
+        0.014,
+        0.025
+       ],
+       "aim_sib": [
+        0.014,
+        0.043
+       ]
+      }
+     }
+    },
+    "camel": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 13.87,
+      "overlap": {
+       "sib_overlap": [
+        0.993,
+        0.452
+       ],
+       "unrelated_overlap": [
+        0.09,
+        0.198
+       ],
+       "aim_own": [
+        0.044,
+        0.04
+       ],
+       "aim_sib": [
+        0.044,
+        0.036
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 12.48,
+      "overlap": {
+       "sib_overlap": [
+        0.993,
+        0.452
+       ],
+       "unrelated_overlap": [
+        0.09,
+        0.198
+       ],
+       "aim_own": [
+        0.05,
+        0.04
+       ],
+       "aim_sib": [
+        0.05,
+        0.036
+       ]
+      }
+     }
+    },
+    "dotted": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 15.23,
+      "overlap": {
+       "sib_overlap": [
+        0.086,
+        0.198
+       ],
+       "unrelated_overlap": [
+        0.071,
+        0.168
+       ],
+       "aim_own": [
+        0.012,
+        0.032
+       ],
+       "aim_sib": [
+        0.01,
+        0.009
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 14.32,
+      "overlap": {
+       "sib_overlap": [
+        0.086,
+        0.198
+       ],
+       "unrelated_overlap": [
+        0.071,
+        0.168
+       ],
+       "aim_own": [
+        0.013,
+        0.036
+       ],
+       "aim_sib": [
+        0.012,
+        0.011
+       ]
+      }
+     }
+    },
+    "short": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 11.53,
+      "overlap": {
+       "sib_overlap": [
+        0.908,
+        0.307
+       ],
+       "unrelated_overlap": [
+        0.083,
+        0.203
+       ],
+       "aim_own": [
+        0.022,
+        0.016
+       ],
+       "aim_sib": [
+        0.022,
+        0.014
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 125,
+      "pairs": 64,
+      "both_right": 61,
+      "sibling_answers": 1,
+      "in_card": 128,
+      "mean_margin": 10.32,
+      "overlap": {
+       "sib_overlap": [
+        0.908,
+        0.307
+       ],
+       "unrelated_overlap": [
+        0.083,
+        0.203
+       ],
+       "aim_own": [
+        0.024,
+        0.017
+       ],
+       "aim_sib": [
+        0.024,
+        0.015
+       ]
+      }
+     }
+    },
+    "named:get_user_id/get_user_name": {
+     "one call": {
+      "items": 2,
+      "right": 2,
+      "pairs": 1,
+      "both_right": 1,
+      "sibling_answers": 0,
+      "in_card": 2,
+      "mean_margin": 17.08,
+      "overlap": {
+       "sib_overlap": [
+        0.992,
+        0.331
+       ],
+       "unrelated_overlap": [
+        0.187,
+        0.118
+       ],
+       "aim_own": [
+        0.008,
+        0.029
+       ],
+       "aim_sib": [
+        0.008,
+        0.028
+       ]
+      }
+     },
+     "memory only": {
+      "items": 2,
+      "right": 2,
+      "pairs": 1,
+      "both_right": 1,
+      "sibling_answers": 0,
+      "in_card": 2,
+      "mean_margin": 17.31,
+      "overlap": {
+       "sib_overlap": [
+        0.992,
+        0.331
+       ],
+       "unrelated_overlap": [
+        0.187,
+        0.118
+       ],
+       "aim_own": [
+        0.01,
+        0.025
+       ],
+       "aim_sib": [
+        0.01,
+        0.024
+       ]
+      }
+     }
+    },
+    "named:c/d asked as a.b.NAME": {
+     "one call": {
+      "items": 2,
+      "right": 2,
+      "pairs": 1,
+      "both_right": 1,
+      "sibling_answers": 0,
+      "in_card": 2,
+      "mean_margin": 4.86,
+      "overlap": {
+       "sib_overlap": [
+        0.869,
+        0.18
+       ],
+       "unrelated_overlap": [
+        0.16,
+        0.122
+       ],
+       "aim_own": [
+        0.013,
+        0.026
+       ],
+       "aim_sib": [
+        0.013,
+        0.034
+       ]
+      }
+     },
+     "memory only": {
+      "items": 2,
+      "right": 2,
+      "pairs": 1,
+      "both_right": 1,
+      "sibling_answers": 0,
+      "in_card": 2,
+      "mean_margin": 5.33,
+      "overlap": {
+       "sib_overlap": [
+        0.869,
+        0.18
+       ],
+       "unrelated_overlap": [
+        0.16,
+        0.122
+       ],
+       "aim_own": [
+        0.014,
+        0.027
+       ],
+       "aim_sib": [
+        0.014,
+        0.035
+       ]
+      }
+     }
+    }
+   },
+   "gate": {
+    "continuations_right": [
+     21444,
+     21564
+    ],
+    "starts_right": [
+     35712,
+     35712
+    ]
+   },
+   "mix_bias": [
+    -2.11,
+    -2.28,
+    -2.1,
+    -0.0
+   ]
+  },
+  "non-commuting, gate without labels": {
+   "name_pool": 3,
+   "weights": 10451291,
+   "families": {
+    "unrelated": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 11.31,
+      "overlap": {
+       "sib_overlap": [
+        0.099,
+        0.039
+       ],
+       "unrelated_overlap": [
+        0.078,
+        0.04
+       ],
+       "aim_own": [
+        0.037,
+        0.019
+       ],
+       "aim_sib": [
+        0.035,
+        0.016
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 9.69,
+      "overlap": {
+       "sib_overlap": [
+        0.099,
+        0.039
+       ],
+       "unrelated_overlap": [
+        0.078,
+        0.04
+       ],
+       "aim_own": [
+        0.044,
+        0.017
+       ],
+       "aim_sib": [
+        0.042,
+        0.015
+       ]
+      }
+     }
+    },
+    "last": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 10.57,
+      "overlap": {
+       "sib_overlap": [
+        0.992,
+        0.043
+       ],
+       "unrelated_overlap": [
+        0.082,
+        0.032
+       ],
+       "aim_own": [
+        0.039,
+        0.016
+       ],
+       "aim_sib": [
+        0.039,
+        0.016
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 9.52,
+      "overlap": {
+       "sib_overlap": [
+        0.992,
+        0.043
+       ],
+       "unrelated_overlap": [
+        0.082,
+        0.032
+       ],
+       "aim_own": [
+        0.045,
+        0.015
+       ],
+       "aim_sib": [
+        0.045,
+        0.014
+       ]
+      }
+     }
+    },
+    "first": {
+     "one call": {
+      "items": 128,
+      "right": 111,
+      "pairs": 64,
+      "both_right": 47,
+      "sibling_answers": 17,
+      "in_card": 128,
+      "mean_margin": 2.82,
+      "overlap": {
+       "sib_overlap": [
+        0.559,
+        0.035
+       ],
+       "unrelated_overlap": [
+        0.084,
+        0.037
+       ],
+       "aim_own": [
+        0.037,
+        0.017
+       ],
+       "aim_sib": [
+        0.036,
+        0.016
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 103,
+      "pairs": 64,
+      "both_right": 39,
+      "sibling_answers": 25,
+      "in_card": 128,
+      "mean_margin": 2.15,
+      "overlap": {
+       "sib_overlap": [
+        0.559,
+        0.035
+       ],
+       "unrelated_overlap": [
+        0.084,
+        0.037
+       ],
+       "aim_own": [
+        0.044,
+        0.015
+       ],
+       "aim_sib": [
+        0.043,
+        0.015
+       ]
+      }
+     }
+    },
+    "middle": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 7.19,
+      "overlap": {
+       "sib_overlap": [
+        0.147,
+        0.042
+       ],
+       "unrelated_overlap": [
+        0.084,
+        0.039
+       ],
+       "aim_own": [
+        0.035,
+        0.02
+       ],
+       "aim_sib": [
+        0.034,
+        0.018
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 127,
+      "pairs": 64,
+      "both_right": 63,
+      "sibling_answers": 1,
+      "in_card": 128,
+      "mean_margin": 6.6,
+      "overlap": {
+       "sib_overlap": [
+        0.147,
+        0.042
+       ],
+       "unrelated_overlap": [
+        0.084,
+        0.039
+       ],
+       "aim_own": [
+        0.042,
+        0.019
+       ],
+       "aim_sib": [
+        0.04,
+        0.017
+       ]
+      }
+     }
+    },
+    "order": {
+     "one call": {
+      "items": 128,
+      "right": 114,
+      "pairs": 64,
+      "both_right": 50,
+      "sibling_answers": 14,
+      "in_card": 128,
+      "mean_margin": 3.28,
+      "overlap": {
+       "sib_overlap": [
+        0.491,
+        0.048
+       ],
+       "unrelated_overlap": [
+        0.074,
+        0.041
+       ],
+       "aim_own": [
+        0.039,
+        0.021
+       ],
+       "aim_sib": [
+        0.039,
+        0.021
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 116,
+      "pairs": 64,
+      "both_right": 52,
+      "sibling_answers": 12,
+      "in_card": 128,
+      "mean_margin": 3.32,
+      "overlap": {
+       "sib_overlap": [
+        0.491,
+        0.048
+       ],
+       "unrelated_overlap": [
+        0.074,
+        0.041
+       ],
+       "aim_own": [
+        0.047,
+        0.019
+       ],
+       "aim_sib": [
+        0.046,
+        0.019
+       ]
+      }
+     }
+    },
+    "prefix": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 8.83,
+      "overlap": {
+       "sib_overlap": [
+        0.126,
+        0.031
+       ],
+       "unrelated_overlap": [
+        0.087,
+        0.035
+       ],
+       "aim_own": [
+        0.029,
+        0.015
+       ],
+       "aim_sib": [
+        0.029,
+        0.016
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 7.94,
+      "overlap": {
+       "sib_overlap": [
+        0.126,
+        0.031
+       ],
+       "unrelated_overlap": [
+        0.087,
+        0.035
+       ],
+       "aim_own": [
+        0.033,
+        0.014
+       ],
+       "aim_sib": [
+        0.034,
+        0.014
+       ]
+      }
+     }
+    },
+    "camel": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 12.29,
+      "overlap": {
+       "sib_overlap": [
+        0.987,
+        0.324
+       ],
+       "unrelated_overlap": [
+        0.083,
+        0.034
+       ],
+       "aim_own": [
+        0.048,
+        0.045
+       ],
+       "aim_sib": [
+        0.048,
+        0.04
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 10.32,
+      "overlap": {
+       "sib_overlap": [
+        0.987,
+        0.324
+       ],
+       "unrelated_overlap": [
+        0.083,
+        0.034
+       ],
+       "aim_own": [
+        0.053,
+        0.039
+       ],
+       "aim_sib": [
+        0.053,
+        0.035
+       ]
+      }
+     }
+    },
+    "dotted": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 11.76,
+      "overlap": {
+       "sib_overlap": [
+        0.087,
+        0.047
+       ],
+       "unrelated_overlap": [
+        0.079,
+        0.039
+       ],
+       "aim_own": [
+        0.037,
+        0.018
+       ],
+       "aim_sib": [
+        0.035,
+        0.014
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 10.85,
+      "overlap": {
+       "sib_overlap": [
+        0.087,
+        0.047
+       ],
+       "unrelated_overlap": [
+        0.079,
+        0.039
+       ],
+       "aim_own": [
+        0.042,
+        0.017
+       ],
+       "aim_sib": [
+        0.039,
+        0.013
+       ]
+      }
+     }
+    },
+    "short": {
+     "one call": {
+      "items": 128,
+      "right": 128,
+      "pairs": 64,
+      "both_right": 64,
+      "sibling_answers": 0,
+      "in_card": 128,
+      "mean_margin": 8.48,
+      "overlap": {
+       "sib_overlap": [
+        0.804,
+        0.117
+       ],
+       "unrelated_overlap": [
+        0.089,
+        0.039
+       ],
+       "aim_own": [
+        0.072,
+        0.009
+       ],
+       "aim_sib": [
+        0.072,
+        0.009
+       ]
+      }
+     },
+     "memory only": {
+      "items": 128,
+      "right": 126,
+      "pairs": 64,
+      "both_right": 62,
+      "sibling_answers": 0,
+      "in_card": 127,
+      "mean_margin": 7.16,
+      "overlap": {
+       "sib_overlap": [
+        0.804,
+        0.117
+       ],
+       "unrelated_overlap": [
+        0.089,
+        0.039
+       ],
+       "aim_own": [
+        0.074,
+        0.009
+       ],
+       "aim_sib": [
+        0.074,
+        0.009
+       ]
+      }
+     }
+    },
+    "named:get_user_id/get_user_name": {
+     "one call": {
+      "items": 2,
+      "right": 2,
+      "pairs": 1,
+      "both_right": 1,
+      "sibling_answers": 0,
+      "in_card": 2,
+      "mean_margin": 13.06,
+      "overlap": {
+       "sib_overlap": [
+        0.991,
+        0.002
+       ],
+       "unrelated_overlap": [
+        0.045,
+        0.014
+       ],
+       "aim_own": [
+        0.039,
+        0.008
+       ],
+       "aim_sib": [
+        0.039,
+        0.017
+       ]
+      }
+     },
+     "memory only": {
+      "items": 2,
+      "right": 2,
+      "pairs": 1,
+      "both_right": 1,
+      "sibling_answers": 0,
+      "in_card": 2,
+      "mean_margin": 11.59,
+      "overlap": {
+       "sib_overlap": [
+        0.991,
+        0.002
+       ],
+       "unrelated_overlap": [
+        0.045,
+        0.014
+       ],
+       "aim_own": [
+        0.049,
+        0.008
+       ],
+       "aim_sib": [
+        0.049,
+        0.016
+       ]
+      }
+     }
+    },
+    "named:c/d asked as a.b.NAME": {
+     "one call": {
+      "items": 2,
+      "right": 2,
+      "pairs": 1,
+      "both_right": 1,
+      "sibling_answers": 0,
+      "in_card": 2,
+      "mean_margin": 2.74,
+      "overlap": {
+       "sib_overlap": [
+        0.754,
+        0.009
+       ],
+       "unrelated_overlap": [
+        0.042,
+        0.013
+       ],
+       "aim_own": [
+        0.044,
+        0.012
+       ],
+       "aim_sib": [
+        0.044,
+        0.018
+       ]
+      }
+     },
+     "memory only": {
+      "items": 2,
+      "right": 2,
+      "pairs": 1,
+      "both_right": 1,
+      "sibling_answers": 0,
+      "in_card": 2,
+      "mean_margin": 3.19,
+      "overlap": {
+       "sib_overlap": [
+        0.754,
+        0.009
+       ],
+       "unrelated_overlap": [
+        0.042,
+        0.013
+       ],
+       "aim_own": [
+        0.043,
+        0.011
+       ],
+       "aim_sib": [
+        0.043,
+        0.017
+       ]
+      }
+     }
+    }
+   },
+   "gate": {
+    "continuations_right": [
+     0,
+     21564
+    ],
+    "starts_right": [
+     35712,
+     35712
+    ]
+   },
+   "mix_bias": [
+    -2.14,
+    -2.29,
+    -2.08,
+    -0.02
+   ]
+  }
+ }
+}

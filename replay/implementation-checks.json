@@ -1,0 +1,69 @@
+{
+ "md5": {
+  "copy": "1ac64015031d405572f5a1ce3cfd1e1b",
+  "snapshot": "beee26dd5a7305bb5d2427c7791a4d0c"
+ },
+ "a_copy_vs_snapshot_max_abs_logit_diff": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "b_write_records_vs_model_bank": [
+  {
+   "T": 521,
+   "d": 16384,
+   "rel_err": 0.0
+  },
+  {
+   "T": 521,
+   "d": 65536,
+   "rel_err": 0.0
+  },
+  {
+   "T": 427,
+   "d": 16384,
+   "rel_err": 0.0
+  },
+  {
+   "T": 427,
+   "d": 65536,
+   "rel_err": 0.0
+  }
+ ],
+ "c_empty_table_vs_none": 0.0,
+ "c_front_padding": 1.52587890625e-05,
+ "d_table_vs_banks": {
+  "table_correct": true,
+  "table_gold_logp": -0.001129840617068112,
+  "session_tokens": 427,
+  "rows": [
+   {
+    "d": 4096,
+    "kl_table_to_bank": 0.14993390440940857,
+    "bank_correct": true,
+    "bank_gold_logp": -0.07653234899044037
+   },
+   {
+    "d": 16384,
+    "kl_table_to_bank": 0.00030453078215941787,
+    "bank_correct": true,
+    "bank_gold_logp": -0.001201106235384941
+   },
+   {
+    "d": 65536,
+    "kl_table_to_bank": 1.991361614273046e-06,
+    "bank_correct": true,
+    "bank_gold_logp": -0.001381400041282177
+   },
+   {
+    "d": 262144,
+    "kl_table_to_bank": -1.0608147249513422e-08,
+    "bank_correct": true,
+    "bank_gold_logp": -0.0012740350794047117
+   }
+  ]
+ }
+}

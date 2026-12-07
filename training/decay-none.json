@@ -1,0 +1,497 @@
+{
+ "weights": 15002254,
+ "peak_gb": 10.62,
+ "history": [
+  {
+   "step": 0,
+   "minutes": 0,
+   "story_loss": 1.5649,
+   "python_loss": 2.2039,
+   "recall": {
+    "8 events": {
+     "who": 100.0,
+     "where": 100.0,
+     "two": 96.7
+    },
+    "8 events, new words": {
+     "who": 99.0,
+     "where": 99.6,
+     "two": 78.6
+    },
+    "8 events, 16 fillers": {
+     "who": 100.0,
+     "where": 100.0,
+     "two": 96.6
+    },
+    "32 events": {
+     "who": 98.3,
+     "where": 100.0,
+     "two": 78.7
+    }
+   },
+   "story_loss_wiped": 1.8569,
+   "recall_wiped": {
+    "who": 2.6,
+    "where": 1.3,
+    "two": 9.6
+   },
+   "by_loops": {
+    "1": {
+     "story_loss": 1.5762,
+     "who": 99.8,
+     "where": 100.0,
+     "two": 43.3
+    },
+    "2": {
+     "story_loss": 1.565,
+     "who": 99.8,
+     "where": 100.0,
+     "two": 97.0
+    },
+    "3": {
+     "story_loss": 1.5649,
+     "who": 100.0,
+     "where": 100.0,
+     "two": 96.7
+    },
+    "4": {
+     "story_loss": 1.5703,
+     "who": 99.8,
+     "where": 100.0,
+     "two": 96.3
+    },
+    "6": {
+     "story_loss": 1.5916,
+     "who": 99.8,
+     "where": 100.0,
+     "two": 94.4
+    },
+    "8": {
+     "story_loss": 1.6272,
+     "who": 99.8,
+     "where": 100.0,
+     "two": 94.4
+    }
+   },
+   "run_time": {
+    "formula": {
+     "who": 100.0,
+     "where": 100.0,
+     "two": 100.0
+    },
+    "2048": {
+     "who": 65.9,
+     "where": 76.8,
+     "two": 41.6
+    },
+    "16384": {
+     "who": 100.0,
+     "where": 100.0,
+     "two": 97.8
+    },
+    "65536": {
+     "who": 100.0,
+     "where": 100.0,
+     "two": 100.0
+    }
+   },
+   "run_time_new_words": {
+    "who": 97.6,
+    "where": 98.9,
+    "two": 70.2
+   }
+  },
+  {
+   "step": 3350,
+   "minutes": 10.0,
+   "tokens": 46440448,
+   "tokens_per_s": 77251,
+   "train_story": 1.554,
+   "train_python": 2.178,
+   "skipped_updates": 0,
+   "biggest_gradient": 4.98,
+   "gradients_over_20": 0,
+   "largest_part_then": {},
+   "cap_acted": [
+    0.425,
+    0.536,
+    0.201
+   ],
+   "sizes": {
+    "GRU recurrent": 0.0563,
+    "GRU input": 0.1264,
+    "GRU output map": 0.1632,
+    "phase up and gate": 0.1282,
+    "phase down": 0.0875,
+    "normalisation_scales": [
+     0.037,
+     0.22,
+     0.322,
+     0.401
+    ],
+    "recurrent_stretch": [
+     12.0,
+     12.0,
+     12.0
+    ],
+    "input_stretch": [
+     24.8,
+     26.1,
+     12.0
+    ]
+   },
+   "train_recall": 0.144,
+   "story_loss": 1.5128,
+   "python_loss": 2.1447,
+   "recall": {
+    "8 events": {
+     "who": 99.8,
+     "where": 100.0,
+     "two": 97.0
+    },
+    "8 events, new words": {
+     "who": 98.8,
+     "where": 99.8,
+     "two": 82.4
+    },
+    "8 events, 16 fillers": {
+     "who": 99.6,
+     "where": 100.0,
+     "two": 96.6
+    },
+    "32 events": {
+     "who": 97.7,
+     "where": 100.0,
+     "two": 75.9
+    }
+   },
+   "samples": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ]
+  },
+  {
+   "step": 6575,
+   "minutes": 20.0,
+   "tokens": 91222016,
+   "tokens_per_s": 75971,
+   "train_story": 1.543,
+   "train_python": 2.142,
+   "skipped_updates": 0,
+   "biggest_gradient": 4.3,
+   "gradients_over_20": 0,
+   "largest_part_then": {},
+   "cap_acted": [
+    0.414,
+    0.588,
+    0.183
+   ],
+   "sizes": {
+    "GRU recurrent": 0.0565,
+    "GRU input": 0.1271,
+    "GRU output map": 0.1655,
+    "phase up and gate": 0.1292,
+    "phase down": 0.0874,
+    "normalisation_scales": [
+     0.036,
+     0.218,
+     0.316,
+     0.396
+    ],
+    "recurrent_stretch": [
+     12.0,
+     12.0,
+     12.0
+    ],
+    "input_stretch": [
+     25.0,
+     26.3,
+     12.3
+    ]
+   },
+   "train_recall": 0.136,
+   "story_loss": 1.5058,
+   "python_loss": 2.1182,
+   "recall": {
+    "8 events": {
+     "who": 100.0,
+     "where": 100.0,
+     "two": 97.8
+    },
+    "8 events, new words": {
+     "who": 98.8,
+     "where": 99.8,
+     "two": 81.3
+    },
+    "8 events, 16 fillers": {
+     "who": 100.0,
+     "where": 100.0,
+     "two": 96.6
+    },
+    "32 events": {
+     "who": 98.7,
+     "where": 100.0,
+     "two": 77.3
+    }
+   },
+   "samples": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ]
+  },
+  {
+   "step": 9600,
+   "minutes": 30.1,
+   "tokens": 133439488,
+   "tokens_per_s": 73972,
+   "train_story": 1.537,
+   "train_python": 2.153,
+   "skipped_updates": 0,
+   "biggest_gradient": 4.99,
+   "gradients_over_20": 0,
+   "largest_part_then": {},
+   "cap_acted": [
+    0.4,
+    0.577,
+    0.179
+   ],
+   "sizes": {
+    "GRU recurrent": 0.0566,
+    "GRU input": 0.1279,
+    "GRU output map": 0.1677,
+    "phase up and gate": 0.1302,
+    "phase down": 0.0875,
+    "normalisation_scales": [
+     0.037,
+     0.215,
+     0.311,
+     0.394
+    ],
+    "recurrent_stretch": [
+     12.0,
+     12.0,
+     12.0
+    ],
+    "input_stretch": [
+     25.2,
+     26.6,
+     12.4
+    ]
+   },
+   "train_recall": 0.121,
+   "story_loss": 1.4934,
+   "python_loss": 2.1231,
+   "recall": {
+    "8 events": {
+     "who": 100.0,
+     "where": 100.0,
+     "two": 98.9
+    },
+    "8 events, new words": {
+     "who": 99.0,
+     "where": 100.0,
+     "two": 88.9
+    },
+    "8 events, 16 fillers": {
+     "who": 99.6,
+     "where": 100.0,
+     "two": 98.9
+    },
+    "32 events": {
+     "who": 99.2,
+     "where": 99.8,
+     "two": 85.1
+    }
+   },
+   "samples": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ]
+  },
+  {
+   "step": 10000,
+   "minutes": 31.4,
+   "tokens": 138870784,
+   "tokens_per_s": 73738,
+   "train_story": 1.538,
+   "train_python": 2.15,
+   "skipped_updates": 0,
+   "biggest_gradient": 5.57,
+   "gradients_over_20": 0,
+   "largest_part_then": {},
+   "cap_acted": [
+    0.338,
+    0.675,
+    0.163
+   ],
+   "sizes": {
+    "GRU recurrent": 0.0566,
+    "GRU input": 0.128,
+    "GRU output map": 0.168,
+    "phase up and gate": 0.1303,
+    "phase down": 0.0876,
+    "normalisation_scales": [
+     0.035,
+     0.215,
+     0.311,
+     0.394
+    ],
+    "recurrent_stretch": [
+     12.0,
+     12.0,
+     12.0
+    ],
+    "input_stretch": [
+     25.2,
+     26.6,
+     12.5
+    ]
+   },
+   "train_recall": 0.143,
+   "story_loss": 1.5158,
+   "python_loss": 2.1083,
+   "recall": {
+    "8 events": {
+     "who": 99.8,
+     "where": 100.0,
+     "two": 97.0
+    },
+    "8 events, new words": {
+     "who": 99.2,
+     "where": 99.8,
+     "two": 91.2
+    },
+    "8 events, 16 fillers": {
+     "who": 99.8,
+     "where": 100.0,
+     "two": 99.3
+    },
+    "32 events": {
+     "who": 98.8,
+     "where": 100.0,
+     "two": 87.5
+    }
+   },
+   "story_loss_wiped": 1.7942,
+   "recall_wiped": {
+    "who": 1.1,
+    "where": 0.4,
+    "two": 10.0
+   },
+   "by_loops": {
+    "1": {
+     "story_loss": 1.5247,
+     "who": 99.6,
+     "where": 100.0,
+     "two": 47.4
+    },
+    "2": {
+     "story_loss": 1.5152,
+     "who": 99.8,
+     "where": 100.0,
+     "two": 97.0
+    },
+    "3": {
+     "story_loss": 1.5158,
+     "who": 99.8,
+     "where": 100.0,
+     "two": 97.0
+    },
+    "4": {
+     "story_loss": 1.5207,
+     "who": 99.8,
+     "where": 100.0,
+     "two": 97.0
+    },
+    "6": {
+     "story_loss": 1.5411,
+     "who": 99.6,
+     "where": 100.0,
+     "two": 97.0
+    },
+    "8": {
+     "story_loss": 1.5763,
+     "who": 99.4,
+     "where": 99.6,
+     "two": 96.3
+    }
+   },
+   "run_time": {
+    "formula": {
+     "who": 100.0,
+     "where": 100.0,
+     "two": 98.9
+    },
+    "2048": {
+     "who": 74.3,
+     "where": 85.4,
+     "two": 56.2
+    },
+    "16384": {
+     "who": 100.0,
+     "where": 100.0,
+     "two": 97.8
+    },
+    "65536": {
+     "who": 100.0,
+     "where": 100.0,
+     "two": 97.8
+    }
+   },
+   "run_time_new_words": {
+    "who": 98.2,
+    "where": 99.5,
+    "two": 78.6
+   },
+   "samples": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+   ]
+  }
+ ],
+ "settings": {
+  "name": "decay-none",
+  "minutes": 60.0,
+  "batch": 64,
+  "recall": 8,
+  "loops": 4,
+  "min_loops": 1,
+  "warm": 1,
+  "seed": 1701,
+  "py_rows": 20,
+  "width": 256,
+  "gru": 1280,
+  "inner": 512,
+  "gru_cut": 64,
+  "gru_cap": 12.0,
+  "decay": 0.0,
+  "weight": 0.25,
+  "lr": 0.0004,
+  "test_every": 10.0,
+  "cap": 12.5,
+  "trap": 0.0,
+  "python": 0.6,
+  "old_join": false,
+  "plain_loss": false,
+  "steady": true,
+  "keep_opt": true,
+  "updates": 10000,
+  "light": false
+ }
+}

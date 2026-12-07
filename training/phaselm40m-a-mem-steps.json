@@ -1,0 +1,164 @@
+[
+ {
+  "step": 0,
+  "minutes": 0,
+  "story_loss": 3.3412089198827744,
+  "python_loss": 1.5840561240911484
+ },
+ {
+  "step": 4650,
+  "minutes": 17.4,
+  "tokens": 38092800,
+  "tokens_per_s": 36406,
+  "train_story": 3.649,
+  "train_python": 1.627,
+  "skipped_updates": 0,
+  "biggest_gradient": 7.02,
+  "gradients_over_20": 0,
+  "largest_part_then": {},
+  "cap_acted": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sizes": {
+   "GRU recurrent": 0.0,
+   "GRU input": 0.0,
+   "GRU output map": 0.0,
+   "phase up and gate": 0.2054,
+   "phase down": 0.2001,
+   "normalisation_scales": [
+    0.044,
+    0.106,
+    0.339,
+    0.449,
+    0.481,
+    0.48,
+    0.415,
+    0.394,
+    0.373,
+    0.339
+   ]
+  },
+  "train_recall": 0.047,
+  "story_loss": 3.664708599448204,
+  "python_loss": 1.6056766211986542
+ },
+ {
+  "step": 9300,
+  "minutes": 32.9,
+  "tokens": 76185600,
+  "tokens_per_s": 38633,
+  "train_story": 3.586,
+  "train_python": 1.627,
+  "skipped_updates": 0,
+  "biggest_gradient": 7.26,
+  "gradients_over_20": 0,
+  "largest_part_then": {},
+  "cap_acted": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sizes": {
+   "GRU recurrent": 0.0,
+   "GRU input": 0.0,
+   "GRU output map": 0.0,
+   "phase up and gate": 0.2107,
+   "phase down": 0.2057,
+   "normalisation_scales": [
+    0.043,
+    0.101,
+    0.336,
+    0.441,
+    0.472,
+    0.471,
+    0.408,
+    0.385,
+    0.364,
+    0.333
+   ]
+  },
+  "train_recall": 0.037,
+  "story_loss": 3.5723536014556885,
+  "python_loss": 1.5729889273643494
+ },
+ {
+  "step": 13950,
+  "minutes": 48.7,
+  "tokens": 114278400,
+  "tokens_per_s": 39074,
+  "train_story": 3.489,
+  "train_python": 1.576,
+  "skipped_updates": 0,
+  "biggest_gradient": 5.03,
+  "gradients_over_20": 0,
+  "largest_part_then": {},
+  "cap_acted": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sizes": {
+   "GRU recurrent": 0.0,
+   "GRU input": 0.0,
+   "GRU output map": 0.0,
+   "phase up and gate": 0.2121,
+   "phase down": 0.2071,
+   "normalisation_scales": [
+    0.042,
+    0.101,
+    0.337,
+    0.44,
+    0.469,
+    0.468,
+    0.408,
+    0.382,
+    0.361,
+    0.33
+   ]
+  },
+  "train_recall": 0.031,
+  "story_loss": 3.4928073287010193,
+  "python_loss": 1.5264237374067307
+ },
+ {
+  "step": 18600,
+  "minutes": 64.6,
+  "tokens": 152371200,
+  "tokens_per_s": 39301,
+  "train_story": 3.448,
+  "train_python": 1.545,
+  "skipped_updates": 0,
+  "biggest_gradient": 3.04,
+  "gradients_over_20": 0,
+  "largest_part_then": {},
+  "cap_acted": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "sizes": {
+   "GRU recurrent": 0.0,
+   "GRU input": 0.0,
+   "GRU output map": 0.0,
+   "phase up and gate": 0.2122,
+   "phase down": 0.2072,
+   "normalisation_scales": [
+    0.042,
+    0.101,
+    0.338,
+    0.439,
+    0.469,
+    0.468,
+    0.408,
+    0.382,
+    0.36,
+    0.33
+   ]
+  },
+  "train_recall": 0.026,
+  "story_loss": 3.4552288353443146,
+  "python_loss": 1.5118149369955063
+ }
+]

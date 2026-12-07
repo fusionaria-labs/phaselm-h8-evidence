@@ -1,0 +1,25 @@
+{
+ "filler_bearing_cards": 4190,
+ "evaluation_nouns_seen": [
+  "col",
+  "event",
+  "item",
+  "order",
+  "page",
+  "row",
+  "state",
+  "table",
+  "user",
+  "value"
+ ],
+ "evaluation_words_seen_as_quoted_literals": [
+  "admin",
+  "black",
+  "html",
+  "json",
+  "private",
+  "public",
+  "sigma",
+  "west"
+ ]
+}

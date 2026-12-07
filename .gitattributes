@@ -1,0 +1,2 @@
+# Preserve the exact bytes indexed by SHA256SUMS on every platform.
+* -text

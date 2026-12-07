@@ -1,0 +1,1892 @@
+{
+ "items": 128,
+ "runs": {
+  "mem": {
+   "arms": {
+    "plain-none": {
+     "resolution_items": 63,
+     "resolution_pairs": 0,
+     "edit_items": 32,
+     "edit_pairs": 0,
+     "joint_pairs": 0,
+     "gate_cut_edit_items": 32,
+     "gate_cut_edit_pairs": 0,
+     "other_side_resolution_items": 63,
+     "other_side_edit_items": 32,
+     "free_resolution_correct": 0,
+     "same_completion_both_sides": 51,
+     "language": {
+      "py": [
+       0,
+       0
+      ],
+      "ts": [
+       0,
+       0
+      ]
+     },
+     "frequent": [
+      [
+       63
+      ],
+      [
+       34
+      ],
+      [
+       30
+      ],
+      [
+       1
+      ]
+     ],
+     "seconds": 2.2
+    },
+    "plain-view_gold": {
+     "resolution_items": 63,
+     "resolution_pairs": 0,
+     "edit_items": 27,
+     "edit_pairs": 0,
+     "joint_pairs": 0,
+     "gate_cut_edit_items": 27,
+     "gate_cut_edit_pairs": 0,
+     "other_side_resolution_items": 63,
+     "other_side_edit_items": 24,
+     "free_resolution_correct": 0,
+     "same_completion_both_sides": 49,
+     "language": {
+      "py": [
+       0,
+       0
+      ],
+      "ts": [
+       0,
+       0
+      ]
+     },
+     "frequent": [
+      [
+       54
+      ],
+      [
+       49
+      ],
+      [
+       15
+      ],
+      [
+       8
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ]
+     ],
+     "seconds": 3.8
+    },
+    "plain-view_wrong": {
+     "resolution_items": 63,
+     "resolution_pairs": 0,
+     "edit_items": 22,
+     "edit_pairs": 0,
+     "joint_pairs": 0,
+     "gate_cut_edit_items": 22,
+     "gate_cut_edit_pairs": 0,
+     "other_side_resolution_items": 63,
+     "other_side_edit_items": 27,
+     "free_resolution_correct": 0,
+     "same_completion_both_sides": 49,
+     "language": {
+      "py": [
+       0,
+       0
+      ],
+      "ts": [
+       0,
+       0
+      ]
+     },
+     "frequent": [
+      [
+       54
+      ],
+      [
+       48
+      ],
+      [
+       16
+      ],
+      [
+       8
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ]
+     ],
+     "seconds": 3.7
+    },
+    "plain-mem_gold": {
+     "resolution_items": 63,
+     "resolution_pairs": 0,
+     "edit_items": 30,
+     "edit_pairs": 0,
+     "joint_pairs": 0,
+     "gate_cut_edit_items": 30,
+     "gate_cut_edit_pairs": 0,
+     "other_side_resolution_items": 63,
+     "other_side_edit_items": 27,
+     "free_resolution_correct": 0,
+     "same_completion_both_sides": 47,
+     "language": {
+      "py": [
+       0,
+       0
+      ],
+      "ts": [
+       0,
+       0
+      ]
+     },
+     "frequent": [
+      [
+       55
+      ],
+      [
+       49
+      ],
+      [
+       12
+      ],
+      [
+       9
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ]
+     ],
+     "seconds": 2.5
+    },
+    "plain-mem_wrong": {
+     "resolution_items": 63,
+     "resolution_pairs": 0,
+     "edit_items": 29,
+     "edit_pairs": 0,
+     "joint_pairs": 0,
+     "gate_cut_edit_items": 29,
+     "gate_cut_edit_pairs": 0,
+     "other_side_resolution_items": 63,
+     "other_side_edit_items": 30,
+     "free_resolution_correct": 0,
+     "same_completion_both_sides": 46,
+     "language": {
+      "py": [
+       0,
+       0
+      ],
+      "ts": [
+       0,
+       0
+      ]
+     },
+     "frequent": [
+      [
+       58
+      ],
+      [
+       45
+      ],
+      [
+       17
+      ],
+      [
+       6
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ]
+     ],
+     "seconds": 2.6
+    },
+    "plain-mem_all": {
+     "resolution_items": 63,
+     "resolution_pairs": 0,
+     "edit_items": 0,
+     "edit_pairs": 0,
+     "joint_pairs": 0,
+     "gate_cut_edit_items": 0,
+     "gate_cut_edit_pairs": 0,
+     "other_side_resolution_items": 63,
+     "other_side_edit_items": 1,
+     "free_resolution_correct": 0,
+     "same_completion_both_sides": 54,
+     "language": {
+      "py": [
+       0,
+       0
+      ],
+      "ts": [
+       0,
+       0
+      ]
+     },
+     "frequent": [
+      [
+       64
+      ],
+      [
+       51
+      ],
+      [
+       10
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ]
+     ],
+     "seconds": 36.3
+    },
+    "plain-mem_native": {
+     "resolution_items": 63,
+     "resolution_pairs": 0,
+     "edit_items": 31,
+     "edit_pairs": 0,
+     "joint_pairs": 0,
+     "gate_cut_edit_items": 31,
+     "gate_cut_edit_pairs": 0,
+     "other_side_resolution_items": 63,
+     "other_side_edit_items": 32,
+     "free_resolution_correct": 0,
+     "same_completion_both_sides": 54,
+     "language": {
+      "py": [
+       0,
+       0
+      ],
+      "ts": [
+       0,
+       0
+      ]
+     },
+     "frequent": [
+      [
+       62
+      ],
+      [
+       40
+      ],
+      [
+       24
+      ],
+      [
+       2
+      ]
+     ],
+     "seconds": 2.3
+    },
+    "plain-mem_module": {
+     "resolution_items": 63,
+     "resolution_pairs": 0,
+     "edit_items": 29,
+     "edit_pairs": 0,
+     "joint_pairs": 0,
+     "gate_cut_edit_items": 29,
+     "gate_cut_edit_pairs": 0,
+     "other_side_resolution_items": 63,
+     "other_side_edit_items": 27,
+     "free_resolution_correct": 0,
+     "same_completion_both_sides": 48,
+     "language": {
+      "py": [
+       0,
+       0
+      ],
+      "ts": [
+       0,
+       0
+      ]
+     },
+     "frequent": [
+      [
+       54
+      ],
+      [
+       52
+      ],
+      [
+       10
+      ],
+      [
+       9
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ]
+     ],
+     "seconds": 2.7
+    },
+    "shots-none": {
+     "resolution_items": 7,
+     "resolution_pairs": 0,
+     "edit_items": 11,
+     "edit_pairs": 0,
+     "joint_pairs": 0,
+     "gate_cut_edit_items": 11,
+     "gate_cut_edit_pairs": 0,
+     "other_side_resolution_items": 7,
+     "other_side_edit_items": 12,
+     "free_resolution_correct": 7,
+     "same_completion_both_sides": 63,
+     "language": {
+      "py": [
+       0,
+       0
+      ],
+      "ts": [
+       0,
+       0
+      ]
+     },
+     "frequent": [
+      [
+       90
+      ],
+      [
+       23
+      ],
+      [
+       15
+      ]
+     ],
+     "seconds": 11.5
+    },
+    "shots-view_gold": {
+     "resolution_items": 3,
+     "resolution_pairs": 0,
+     "edit_items": 11,
+     "edit_pairs": 0,
+     "joint_pairs": 0,
+     "gate_cut_edit_items": 11,
+     "gate_cut_edit_pairs": 0,
+     "other_side_resolution_items": 3,
+     "other_side_edit_items": 10,
+     "free_resolution_correct": 3,
+     "same_completion_both_sides": 63,
+     "language": {
+      "py": [
+       0,
+       0
+      ],
+      "ts": [
+       0,
+       0
+      ]
+     },
+     "frequent": [
+      [
+       89
+      ],
+      [
+       26
+      ],
+      [
+       13
+      ]
+     ],
+     "seconds": 15.0
+    },
+    "shots-view_wrong": {
+     "resolution_items": 2,
+     "resolution_pairs": 0,
+     "edit_items": 10,
+     "edit_pairs": 0,
+     "joint_pairs": 0,
+     "gate_cut_edit_items": 10,
+     "gate_cut_edit_pairs": 0,
+     "other_side_resolution_items": 2,
+     "other_side_edit_items": 11,
+     "free_resolution_correct": 2,
+     "same_completion_both_sides": 62,
+     "language": {
+      "py": [
+       0,
+       0
+      ],
+      "ts": [
+       0,
+       0
+      ]
+     },
+     "frequent": [
+      [
+       90
+      ],
+      [
+       25
+      ],
+      [
+       13
+      ]
+     ],
+     "seconds": 14.8
+    },
+    "shots-mem_gold": {
+     "resolution_items": 7,
+     "resolution_pairs": 0,
+     "edit_items": 12,
+     "edit_pairs": 0,
+     "joint_pairs": 0,
+     "gate_cut_edit_items": 12,
+     "gate_cut_edit_pairs": 0,
+     "other_side_resolution_items": 6,
+     "other_side_edit_items": 12,
+     "free_resolution_correct": 7,
+     "same_completion_both_sides": 62,
+     "language": {
+      "py": [
+       0,
+       0
+      ],
+      "ts": [
+       0,
+       0
+      ]
+     },
+     "frequent": [
+      [
+       89
+      ],
+      [
+       23
+      ],
+      [
+       16
+      ]
+     ],
+     "seconds": 11.8
+    },
+    "shots-mem_wrong": {
+     "resolution_items": 7,
+     "resolution_pairs": 0,
+     "edit_items": 11,
+     "edit_pairs": 0,
+     "joint_pairs": 0,
+     "gate_cut_edit_items": 11,
+     "gate_cut_edit_pairs": 0,
+     "other_side_resolution_items": 6,
+     "other_side_edit_items": 12,
+     "free_resolution_correct": 7,
+     "same_completion_both_sides": 63,
+     "language": {
+      "py": [
+       0,
+       0
+      ],
+      "ts": [
+       0,
+       0
+      ]
+     },
+     "frequent": [
+      [
+       90
+      ],
+      [
+       23
+      ],
+      [
+       15
+      ]
+     ],
+     "seconds": 12.2
+    },
+    "shots-mem_all": {
+     "resolution_items": 3,
+     "resolution_pairs": 0,
+     "edit_items": 15,
+     "edit_pairs": 0,
+     "joint_pairs": 0,
+     "gate_cut_edit_items": 15,
+     "gate_cut_edit_pairs": 0,
+     "other_side_resolution_items": 4,
+     "other_side_edit_items": 15,
+     "free_resolution_correct": 3,
+     "same_completion_both_sides": 63,
+     "language": {
+      "py": [
+       0,
+       0
+      ],
+      "ts": [
+       0,
+       0
+      ]
+     },
+     "frequent": [
+      [
+       81
+      ],
+      [
+       24
+      ],
+      [
+       23
+      ]
+     ],
+     "seconds": 76.2
+    },
+    "shots-mem_native": {
+     "resolution_items": 8,
+     "resolution_pairs": 0,
+     "edit_items": 11,
+     "edit_pairs": 0,
+     "joint_pairs": 0,
+     "gate_cut_edit_items": 11,
+     "gate_cut_edit_pairs": 0,
+     "other_side_resolution_items": 7,
+     "other_side_edit_items": 12,
+     "free_resolution_correct": 8,
+     "same_completion_both_sides": 63,
+     "language": {
+      "py": [
+       0,
+       0
+      ],
+      "ts": [
+       0,
+       0
+      ]
+     },
+     "frequent": [
+      [
+       90
+      ],
+      [
+       23
+      ],
+      [
+       15
+      ]
+     ],
+     "seconds": 11.8
+    },
+    "shots-mem_module": {
+     "resolution_items": 6,
+     "resolution_pairs": 0,
+     "edit_items": 13,
+     "edit_pairs": 0,
+     "joint_pairs": 0,
+     "gate_cut_edit_items": 13,
+     "gate_cut_edit_pairs": 0,
+     "other_side_resolution_items": 5,
+     "other_side_edit_items": 12,
+     "free_resolution_correct": 6,
+     "same_completion_both_sides": 61,
+     "language": {
+      "py": [
+       0,
+       0
+      ],
+      "ts": [
+       0,
+       0
+      ]
+     },
+     "frequent": [
+      [
+       88
+      ],
+      [
+       23
+      ],
+      [
+       17
+      ]
+     ],
+     "seconds": 13.0
+    }
+   },
+   "margins": {
+    "plain-view_gold-res": {
+     "pairs": 0,
+     "controls": {
+      "none": 0,
+      "view_wrong": 0
+     },
+     "minus_none": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_wrong": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_better_control_per_pair": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "plain-view_gold-edit": {
+     "pairs": 0,
+     "controls": {
+      "none": 0,
+      "view_wrong": 0
+     },
+     "minus_none": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_wrong": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_better_control_per_pair": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "plain-view_gold-joint": {
+     "pairs": 0,
+     "controls": {
+      "none": 0,
+      "view_wrong": 0
+     },
+     "minus_none": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_wrong": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_better_control_per_pair": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "plain-mem_gold-res": {
+     "pairs": 0,
+     "controls": {
+      "none": 0,
+      "mem_wrong": 0
+     },
+     "minus_none": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_wrong": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_better_control_per_pair": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "plain-mem_gold-edit": {
+     "pairs": 0,
+     "controls": {
+      "none": 0,
+      "mem_wrong": 0
+     },
+     "minus_none": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_wrong": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_better_control_per_pair": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "plain-mem_gold-joint": {
+     "pairs": 0,
+     "controls": {
+      "none": 0,
+      "mem_wrong": 0
+     },
+     "minus_none": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_wrong": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_better_control_per_pair": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "plain-mem_all-res": {
+     "pairs": 0,
+     "controls": {
+      "none": 0,
+      "mem_wrong": 0
+     },
+     "minus_none": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_wrong": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_better_control_per_pair": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "plain-mem_all-edit": {
+     "pairs": 0,
+     "controls": {
+      "none": 0,
+      "mem_wrong": 0
+     },
+     "minus_none": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_wrong": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_better_control_per_pair": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "plain-mem_all-joint": {
+     "pairs": 0,
+     "controls": {
+      "none": 0,
+      "mem_wrong": 0
+     },
+     "minus_none": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_wrong": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_better_control_per_pair": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "plain-mem_native-res": {
+     "pairs": 0,
+     "controls": {
+      "none": 0,
+      "mem_wrong": 0
+     },
+     "minus_none": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_wrong": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_better_control_per_pair": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "plain-mem_native-edit": {
+     "pairs": 0,
+     "controls": {
+      "none": 0,
+      "mem_wrong": 0
+     },
+     "minus_none": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_wrong": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_better_control_per_pair": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "plain-mem_native-joint": {
+     "pairs": 0,
+     "controls": {
+      "none": 0,
+      "mem_wrong": 0
+     },
+     "minus_none": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_wrong": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_better_control_per_pair": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "plain-mem_module-res": {
+     "pairs": 0,
+     "controls": {
+      "none": 0,
+      "mem_wrong": 0
+     },
+     "minus_none": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_wrong": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_better_control_per_pair": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "plain-mem_module-edit": {
+     "pairs": 0,
+     "controls": {
+      "none": 0,
+      "mem_wrong": 0
+     },
+     "minus_none": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_wrong": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_better_control_per_pair": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "plain-mem_module-joint": {
+     "pairs": 0,
+     "controls": {
+      "none": 0,
+      "mem_wrong": 0
+     },
+     "minus_none": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_wrong": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_better_control_per_pair": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "shots-view_gold-res": {
+     "pairs": 0,
+     "controls": {
+      "none": 0,
+      "view_wrong": 0
+     },
+     "minus_none": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_wrong": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_better_control_per_pair": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "shots-view_gold-edit": {
+     "pairs": 0,
+     "controls": {
+      "none": 0,
+      "view_wrong": 0
+     },
+     "minus_none": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_wrong": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_better_control_per_pair": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "shots-view_gold-joint": {
+     "pairs": 0,
+     "controls": {
+      "none": 0,
+      "view_wrong": 0
+     },
+     "minus_none": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_wrong": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_better_control_per_pair": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "shots-mem_gold-res": {
+     "pairs": 0,
+     "controls": {
+      "none": 0,
+      "mem_wrong": 0
+     },
+     "minus_none": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_wrong": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_better_control_per_pair": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "shots-mem_gold-edit": {
+     "pairs": 0,
+     "controls": {
+      "none": 0,
+      "mem_wrong": 0
+     },
+     "minus_none": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_wrong": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_better_control_per_pair": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "shots-mem_gold-joint": {
+     "pairs": 0,
+     "controls": {
+      "none": 0,
+      "mem_wrong": 0
+     },
+     "minus_none": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_wrong": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_better_control_per_pair": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "shots-mem_all-res": {
+     "pairs": 0,
+     "controls": {
+      "none": 0,
+      "mem_wrong": 0
+     },
+     "minus_none": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_wrong": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_better_control_per_pair": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "shots-mem_all-edit": {
+     "pairs": 0,
+     "controls": {
+      "none": 0,
+      "mem_wrong": 0
+     },
+     "minus_none": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_wrong": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_better_control_per_pair": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "shots-mem_all-joint": {
+     "pairs": 0,
+     "controls": {
+      "none": 0,
+      "mem_wrong": 0
+     },
+     "minus_none": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_wrong": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_better_control_per_pair": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "shots-mem_native-res": {
+     "pairs": 0,
+     "controls": {
+      "none": 0,
+      "mem_wrong": 0
+     },
+     "minus_none": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_wrong": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_better_control_per_pair": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "shots-mem_native-edit": {
+     "pairs": 0,
+     "controls": {
+      "none": 0,
+      "mem_wrong": 0
+     },
+     "minus_none": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_wrong": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_better_control_per_pair": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "shots-mem_native-joint": {
+     "pairs": 0,
+     "controls": {
+      "none": 0,
+      "mem_wrong": 0
+     },
+     "minus_none": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_wrong": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_better_control_per_pair": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "shots-mem_module-res": {
+     "pairs": 0,
+     "controls": {
+      "none": 0,
+      "mem_wrong": 0
+     },
+     "minus_none": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_wrong": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_better_control_per_pair": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "shots-mem_module-edit": {
+     "pairs": 0,
+     "controls": {
+      "none": 0,
+      "mem_wrong": 0
+     },
+     "minus_none": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_wrong": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_better_control_per_pair": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "shots-mem_module-joint": {
+     "pairs": 0,
+     "controls": {
+      "none": 0,
+      "mem_wrong": 0
+     },
+     "minus_none": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_wrong": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "minus_better_control_per_pair": [
+      0.0,
+      [
+       0.0,
+       0.0
+      ]
+     ]
+    }
+   },
+   "native_route": {
+    "gold_records": 132,
+    "twin_records": 130,
+    "top1_is_gold": 4,
+    "same_repo_path": 244,
+    "queries": 256,
+    "records": 8192
+   }
+  },
+  "pre": {
+   "arms": {
+    "plain-none": {
+     "resolution_items": 63,
+     "resolution_pairs": 0,
+     "edit_items": 32,
+     "edit_pairs": 0,
+     "joint_pairs": 0,
+     "gate_cut_edit_items": 32,
+     "gate_cut_edit_pairs": 0,
+     "other_side_resolution_items": 63,
+     "other_side_edit_items": 31,
+     "free_resolution_correct": 0,
+     "same_completion_both_sides": 53,
+     "language": {
+      "py": [
+       0,
+       0
+      ],
+      "ts": [
+       0,
+       0
+      ]
+     },
+     "frequent": [
+      [
+       62
+      ],
+      [
+       35
+      ],
+      [
+       29
+      ],
+      [
+       2
+      ]
+     ],
+     "seconds": 2.2
+    },
+    "plain-view_gold": {
+     "resolution_items": 63,
+     "resolution_pairs": 0,
+     "edit_items": 31,
+     "edit_pairs": 1,
+     "joint_pairs": 0,
+     "gate_cut_edit_items": 31,
+     "gate_cut_edit_pairs": 1,
+     "other_side_resolution_items": 63,
+     "other_side_edit_items": 29,
+     "free_resolution_correct": 1,
+     "same_completion_both_sides": 47,
+     "language": {
+      "py": [
+       0,
+       0
+      ],
+      "ts": [
+       0,
+       1
+      ]
+     },
+     "frequent": [
+      [
+       57
+      ],
+      [
+       48
+      ],
+      [
+       13
+      ],
+      [
+       6
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ]
+     ],
+     "seconds": 4.0
+    },
+    "plain-mem_gold": {
+     "resolution_items": 63,
+     "resolution_pairs": 0,
+     "edit_items": 33,
+     "edit_pairs": 0,
+     "joint_pairs": 0,
+     "gate_cut_edit_items": 33,
+     "gate_cut_edit_pairs": 0,
+     "other_side_resolution_items": 63,
+     "other_side_edit_items": 30,
+     "free_resolution_correct": 0,
+     "same_completion_both_sides": 46,
+     "language": {
+      "py": [
+       0,
+       0
+      ],
+      "ts": [
+       0,
+       0
+      ]
+     },
+     "frequent": [
+      [
+       62
+      ],
+      [
+       44
+      ],
+      [
+       16
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ]
+     ],
+     "seconds": 3.4
+    },
+    "shots-none": {
+     "resolution_items": 1,
+     "resolution_pairs": 0,
+     "edit_items": 10,
+     "edit_pairs": 0,
+     "joint_pairs": 0,
+     "gate_cut_edit_items": 10,
+     "gate_cut_edit_pairs": 0,
+     "other_side_resolution_items": 1,
+     "other_side_edit_items": 10,
+     "free_resolution_correct": 1,
+     "same_completion_both_sides": 64,
+     "language": {
+      "py": [
+       0,
+       0
+      ],
+      "ts": [
+       0,
+       0
+      ]
+     },
+     "frequent": [
+      [
+       78
+      ],
+      [
+       40
+      ],
+      [
+       10
+      ]
+     ],
+     "seconds": 11.8
+    },
+    "shots-view_gold": {
+     "resolution_items": 1,
+     "resolution_pairs": 0,
+     "edit_items": 11,
+     "edit_pairs": 0,
+     "joint_pairs": 0,
+     "gate_cut_edit_items": 11,
+     "gate_cut_edit_pairs": 0,
+     "other_side_resolution_items": 1,
+     "other_side_edit_items": 10,
+     "free_resolution_correct": 1,
+     "same_completion_both_sides": 62,
+     "language": {
+      "py": [
+       0,
+       0
+      ],
+      "ts": [
+       0,
+       0
+      ]
+     },
+     "frequent": [
+      [
+       75
+      ],
+      [
+       42
+      ],
+      [
+       11
+      ]
+     ],
+     "seconds": 14.8
+    },
+    "shots-mem_gold": {
+     "resolution_items": 1,
+     "resolution_pairs": 0,
+     "edit_items": 11,
+     "edit_pairs": 0,
+     "joint_pairs": 0,
+     "gate_cut_edit_items": 11,
+     "gate_cut_edit_pairs": 0,
+     "other_side_resolution_items": 1,
+     "other_side_edit_items": 10,
+     "free_resolution_correct": 1,
+     "same_completion_both_sides": 63,
+     "language": {
+      "py": [
+       0,
+       0
+      ],
+      "ts": [
+       0,
+       0
+      ]
+     },
+     "frequent": [
+      [
+       78
+      ],
+      [
+       39
+      ],
+      [
+       11
+      ]
+     ],
+     "seconds": 11.9
+    }
+   },
+   "margins": {}
+  },
+  "u0": {
+   "arms": {
+    "plain-none": {
+     "resolution_items": 12,
+     "resolution_pairs": 0,
+     "edit_items": 0,
+     "edit_pairs": 0,
+     "joint_pairs": 0,
+     "gate_cut_edit_items": 0,
+     "gate_cut_edit_pairs": 0,
+     "other_side_resolution_items": 12,
+     "other_side_edit_items": 0,
+     "free_resolution_correct": 0,
+     "same_completion_both_sides": 64,
+     "language": {
+      "py": [
+       0,
+       0
+      ],
+      "ts": [
+       0,
+       0
+      ]
+     },
+     "frequent": [
+      [
+       128
+      ]
+     ],
+     "seconds": 12.3
+    },
+    "plain-view_gold": {
+     "resolution_items": 12,
+     "resolution_pairs": 0,
+     "edit_items": 0,
+     "edit_pairs": 0,
+     "joint_pairs": 0,
+     "gate_cut_edit_items": 0,
+     "gate_cut_edit_pairs": 0,
+     "other_side_resolution_items": 12,
+     "other_side_edit_items": 0,
+     "free_resolution_correct": 0,
+     "same_completion_both_sides": 64,
+     "language": {
+      "py": [
+       0,
+       0
+      ],
+      "ts": [
+       0,
+       0
+      ]
+     },
+     "frequent": [
+      [
+       128
+      ]
+     ],
+     "seconds": 23.0
+    },
+    "plain-mem_gold": {
+     "resolution_items": 12,
+     "resolution_pairs": 0,
+     "edit_items": 0,
+     "edit_pairs": 0,
+     "joint_pairs": 0,
+     "gate_cut_edit_items": 0,
+     "gate_cut_edit_pairs": 0,
+     "other_side_resolution_items": 12,
+     "other_side_edit_items": 0,
+     "free_resolution_correct": 0,
+     "same_completion_both_sides": 64,
+     "language": {
+      "py": [
+       0,
+       0
+      ],
+      "ts": [
+       0,
+       0
+      ]
+     },
+     "frequent": [
+      [
+       128
+      ]
+     ],
+     "seconds": 13.0
+    },
+    "shots-none": {
+     "resolution_items": 12,
+     "resolution_pairs": 0,
+     "edit_items": 0,
+     "edit_pairs": 0,
+     "joint_pairs": 0,
+     "gate_cut_edit_items": 0,
+     "gate_cut_edit_pairs": 0,
+     "other_side_resolution_items": 12,
+     "other_side_edit_items": 0,
+     "free_resolution_correct": 0,
+     "same_completion_both_sides": 64,
+     "language": {
+      "py": [
+       0,
+       0
+      ],
+      "ts": [
+       0,
+       0
+      ]
+     },
+     "frequent": [
+      [
+       128
+      ]
+     ],
+     "seconds": 52.7
+    },
+    "shots-view_gold": {
+     "resolution_items": 12,
+     "resolution_pairs": 0,
+     "edit_items": 0,
+     "edit_pairs": 0,
+     "joint_pairs": 0,
+     "gate_cut_edit_items": 0,
+     "gate_cut_edit_pairs": 0,
+     "other_side_resolution_items": 12,
+     "other_side_edit_items": 0,
+     "free_resolution_correct": 0,
+     "same_completion_both_sides": 64,
+     "language": {
+      "py": [
+       0,
+       0
+      ],
+      "ts": [
+       0,
+       0
+      ]
+     },
+     "frequent": [
+      [
+       128
+      ]
+     ],
+     "seconds": 65.4
+    },
+    "shots-mem_gold": {
+     "resolution_items": 12,
+     "resolution_pairs": 0,
+     "edit_items": 0,
+     "edit_pairs": 0,
+     "joint_pairs": 0,
+     "gate_cut_edit_items": 0,
+     "gate_cut_edit_pairs": 0,
+     "other_side_resolution_items": 12,
+     "other_side_edit_items": 0,
+     "free_resolution_correct": 0,
+     "same_completion_both_sides": 64,
+     "language": {
+      "py": [
+       0,
+       0
+      ],
+      "ts": [
+       0,
+       0
+      ]
+     },
+     "frequent": [
+      [
+       128
+      ]
+     ],
+     "seconds": 54.1
+    }
+   },
+   "margins": {}
+  }
+ },
+ "seconds": 506.5
+}

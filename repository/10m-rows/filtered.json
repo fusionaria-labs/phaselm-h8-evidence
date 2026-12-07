@@ -1,0 +1,2178 @@
+[
+ {
+  "i": 0,
+  "pair": "py00",
+  "side": 0,
+  "lang": "py",
+  "repo": "click",
+  "truth": 1,
+  "resolution": 2,
+  "scores": [
+   7.534736633300781,
+   7.730806350708008,
+   7.214401721954346,
+   6.268747329711914
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 1,
+  "pair": "py00",
+  "side": 1,
+  "lang": "py",
+  "repo": "click",
+  "truth": 2,
+  "resolution": 2,
+  "scores": [
+   6.9771223068237305,
+   7.290034770965576,
+   6.880301475524902,
+   5.7472639083862305
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 2,
+  "pair": "py01",
+  "side": 0,
+  "lang": "py",
+  "repo": "fsspec",
+  "truth": 1,
+  "resolution": 1,
+  "scores": [
+   7.454211235046387,
+   7.432246208190918,
+   7.011969089508057,
+   5.652770042419434
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 3,
+  "pair": "py01",
+  "side": 1,
+  "lang": "py",
+  "repo": "fsspec",
+  "truth": 3,
+  "resolution": 2,
+  "scores": [
+   6.889121055603027,
+   7.344235420227051,
+   7.010869026184082,
+   5.96638298034668
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 4,
+  "pair": "py02",
+  "side": 0,
+  "lang": "py",
+  "repo": "jinja2",
+  "truth": 1,
+  "resolution": 2,
+  "scores": [
+   7.455328941345215,
+   7.7043776512146,
+   6.772990703582764,
+   5.802642345428467
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 5,
+  "pair": "py02",
+  "side": 1,
+  "lang": "py",
+  "repo": "jinja2",
+  "truth": 2,
+  "resolution": 2,
+  "scores": [
+   6.851759910583496,
+   7.0277204513549805,
+   6.262765884399414,
+   5.9193267822265625
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 6,
+  "pair": "py03",
+  "side": 0,
+  "lang": "py",
+  "repo": "mpmath",
+  "truth": 1,
+  "resolution": 2,
+  "scores": [
+   7.619317054748535,
+   7.986963748931885,
+   7.537906169891357,
+   6.1230058670043945
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 7,
+  "pair": "py03",
+  "side": 1,
+  "lang": "py",
+  "repo": "mpmath",
+  "truth": 2,
+  "resolution": 2,
+  "scores": [
+   6.44171667098999,
+   6.692874908447266,
+   6.274995803833008,
+   4.867532730102539
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 8,
+  "pair": "py04",
+  "side": 0,
+  "lang": "py",
+  "repo": "networkx",
+  "truth": 2,
+  "resolution": 1,
+  "scores": [
+   6.947548866271973,
+   6.712647914886475,
+   6.180974006652832,
+   5.51859188079834
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 9,
+  "pair": "py04",
+  "side": 1,
+  "lang": "py",
+  "repo": "networkx",
+  "truth": 1,
+  "resolution": 2,
+  "scores": [
+   6.381083965301514,
+   6.913822174072266,
+   6.549433708190918,
+   5.3986358642578125
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 10,
+  "pair": "py05",
+  "side": 0,
+  "lang": "py",
+  "repo": "pygments",
+  "truth": 2,
+  "resolution": 2,
+  "scores": [
+   7.214735507965088,
+   7.3192925453186035,
+   7.253499507904053,
+   6.2974534034729
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 11,
+  "pair": "py05",
+  "side": 1,
+  "lang": "py",
+  "repo": "pygments",
+  "truth": 1,
+  "resolution": 2,
+  "scores": [
+   6.716190338134766,
+   7.464214324951172,
+   7.040308952331543,
+   5.999412536621094
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 12,
+  "pair": "py06",
+  "side": 0,
+  "lang": "py",
+  "repo": "requests",
+  "truth": 1,
+  "resolution": 2,
+  "scores": [
+   7.676143646240234,
+   7.999114990234375,
+   7.3748369216918945,
+   6.93609619140625
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 13,
+  "pair": "py06",
+  "side": 1,
+  "lang": "py",
+  "repo": "requests",
+  "truth": 2,
+  "resolution": 2,
+  "scores": [
+   7.333560943603516,
+   7.422907829284668,
+   6.8372802734375,
+   6.214944839477539
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 14,
+  "pair": "py07",
+  "side": 0,
+  "lang": "py",
+  "repo": "rich",
+  "truth": 3,
+  "resolution": 2,
+  "scores": [
+   7.12122917175293,
+   7.584237098693848,
+   6.726994037628174,
+   6.131087779998779
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 15,
+  "pair": "py07",
+  "side": 1,
+  "lang": "py",
+  "repo": "rich",
+  "truth": 1,
+  "resolution": 2,
+  "scores": [
+   6.71482515335083,
+   7.153945446014404,
+   6.623170852661133,
+   6.263339042663574
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 16,
+  "pair": "py08",
+  "side": 0,
+  "lang": "py",
+  "repo": "sympy",
+  "truth": 1,
+  "resolution": 1,
+  "scores": [
+   7.419867515563965,
+   7.069878578186035,
+   6.975090980529785,
+   6.038408279418945
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 17,
+  "pair": "py08",
+  "side": 1,
+  "lang": "py",
+  "repo": "sympy",
+  "truth": 4,
+  "resolution": 2,
+  "scores": [
+   6.635661602020264,
+   7.215315818786621,
+   6.549404144287109,
+   5.592426300048828
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 18,
+  "pair": "py09",
+  "side": 0,
+  "lang": "py",
+  "repo": "click",
+  "truth": 2,
+  "resolution": 2,
+  "scores": [
+   6.601250648498535,
+   7.085470199584961,
+   6.3958845138549805,
+   5.663809299468994
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 19,
+  "pair": "py09",
+  "side": 1,
+  "lang": "py",
+  "repo": "click",
+  "truth": 1,
+  "resolution": 2,
+  "scores": [
+   5.896188259124756,
+   6.662649154663086,
+   5.88664436340332,
+   4.854954719543457
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 20,
+  "pair": "py10",
+  "side": 0,
+  "lang": "py",
+  "repo": "fsspec",
+  "truth": 1,
+  "resolution": 2,
+  "scores": [
+   8.610873222351074,
+   9.072894096374512,
+   7.883528232574463,
+   7.061182022094727
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 21,
+  "pair": "py10",
+  "side": 1,
+  "lang": "py",
+  "repo": "fsspec",
+  "truth": 2,
+  "resolution": 2,
+  "scores": [
+   7.782466888427734,
+   7.967662334442139,
+   7.621640205383301,
+   7.1518330574035645
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 22,
+  "pair": "py11",
+  "side": 0,
+  "lang": "py",
+  "repo": "jinja2",
+  "truth": 1,
+  "resolution": 2,
+  "scores": [
+   8.724102020263672,
+   8.955560684204102,
+   8.031183242797852,
+   6.869133949279785
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 23,
+  "pair": "py11",
+  "side": 1,
+  "lang": "py",
+  "repo": "jinja2",
+  "truth": 2,
+  "resolution": 2,
+  "scores": [
+   7.998438835144043,
+   8.012162208557129,
+   7.223389625549316,
+   6.536536693572998
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 24,
+  "pair": "py12",
+  "side": 0,
+  "lang": "py",
+  "repo": "mpmath",
+  "truth": 1,
+  "resolution": 2,
+  "scores": [
+   6.482180595397949,
+   6.498241901397705,
+   6.259280204772949,
+   4.890896797180176
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 25,
+  "pair": "py12",
+  "side": 1,
+  "lang": "py",
+  "repo": "mpmath",
+  "truth": 2,
+  "resolution": 2,
+  "scores": [
+   6.565467357635498,
+   6.87309455871582,
+   6.218240737915039,
+   4.7836527824401855
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 26,
+  "pair": "py13",
+  "side": 0,
+  "lang": "py",
+  "repo": "networkx",
+  "truth": 1,
+  "resolution": 2,
+  "scores": [
+   7.3213043212890625,
+   7.790886402130127,
+   7.20186710357666,
+   5.733035564422607
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 27,
+  "pair": "py13",
+  "side": 1,
+  "lang": "py",
+  "repo": "networkx",
+  "truth": 2,
+  "resolution": 2,
+  "scores": [
+   6.946953773498535,
+   7.529392242431641,
+   6.927269458770752,
+   5.784928321838379
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 28,
+  "pair": "py14",
+  "side": 0,
+  "lang": "py",
+  "repo": "pygments",
+  "truth": 1,
+  "resolution": 2,
+  "scores": [
+   7.0092082023620605,
+   7.291111469268799,
+   7.008485794067383,
+   6.464808464050293
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 29,
+  "pair": "py14",
+  "side": 1,
+  "lang": "py",
+  "repo": "pygments",
+  "truth": 3,
+  "resolution": 2,
+  "scores": [
+   7.01014518737793,
+   7.276239395141602,
+   6.770214557647705,
+   6.087577819824219
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 30,
+  "pair": "py15",
+  "side": 0,
+  "lang": "py",
+  "repo": "sympy",
+  "truth": 2,
+  "resolution": 1,
+  "scores": [
+   8.121145248413086,
+   8.108739852905273,
+   7.820481300354004,
+   6.8221845626831055
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 31,
+  "pair": "py15",
+  "side": 1,
+  "lang": "py",
+  "repo": "sympy",
+  "truth": 1,
+  "resolution": 2,
+  "scores": [
+   7.813190460205078,
+   7.90792179107666,
+   6.916446685791016,
+   6.161398887634277
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 32,
+  "pair": "py16",
+  "side": 0,
+  "lang": "py",
+  "repo": "fsspec",
+  "truth": 1,
+  "resolution": 2,
+  "scores": [
+   7.146213531494141,
+   7.587467670440674,
+   6.996682167053223,
+   5.8504414558410645
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 33,
+  "pair": "py16",
+  "side": 1,
+  "lang": "py",
+  "repo": "fsspec",
+  "truth": 3,
+  "resolution": 2,
+  "scores": [
+   7.137449264526367,
+   7.864728927612305,
+   7.480544090270996,
+   6.394007205963135
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 34,
+  "pair": "py17",
+  "side": 0,
+  "lang": "py",
+  "repo": "mpmath",
+  "truth": 1,
+  "resolution": 1,
+  "scores": [
+   7.050810813903809,
+   6.803658485412598,
+   6.082970142364502,
+   5.244755744934082
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 35,
+  "pair": "py17",
+  "side": 1,
+  "lang": "py",
+  "repo": "mpmath",
+  "truth": 2,
+  "resolution": 2,
+  "scores": [
+   7.418740272521973,
+   7.711861610412598,
+   7.110487937927246,
+   5.668041706085205
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 36,
+  "pair": "py18",
+  "side": 0,
+  "lang": "py",
+  "repo": "networkx",
+  "truth": 1,
+  "resolution": 2,
+  "scores": [
+   7.361518383026123,
+   7.839099407196045,
+   7.303951263427734,
+   5.987209796905518
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 37,
+  "pair": "py18",
+  "side": 1,
+  "lang": "py",
+  "repo": "networkx",
+  "truth": 2,
+  "resolution": 2,
+  "scores": [
+   6.932966232299805,
+   7.324611186981201,
+   6.957261085510254,
+   5.839667320251465
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 38,
+  "pair": "py19",
+  "side": 0,
+  "lang": "py",
+  "repo": "pygments",
+  "truth": 2,
+  "resolution": 2,
+  "scores": [
+   7.541328430175781,
+   7.773594856262207,
+   7.408524513244629,
+   6.54703426361084
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 39,
+  "pair": "py19",
+  "side": 1,
+  "lang": "py",
+  "repo": "pygments",
+  "truth": 1,
+  "resolution": 2,
+  "scores": [
+   7.344089508056641,
+   8.180328369140625,
+   7.491511344909668,
+   6.782012939453125
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 40,
+  "pair": "py20",
+  "side": 0,
+  "lang": "py",
+  "repo": "sympy",
+  "truth": 2,
+  "resolution": 1,
+  "scores": [
+   7.267263412475586,
+   7.116442680358887,
+   6.739658832550049,
+   5.87158203125
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 41,
+  "pair": "py20",
+  "side": 1,
+  "lang": "py",
+  "repo": "sympy",
+  "truth": 1,
+  "resolution": 1,
+  "scores": [
+   7.3066816329956055,
+   7.241203308105469,
+   6.8084893226623535,
+   5.726859092712402
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 42,
+  "pair": "py21",
+  "side": 0,
+  "lang": "py",
+  "repo": "fsspec",
+  "truth": 1,
+  "resolution": 2,
+  "scores": [
+   6.293923377990723,
+   6.847473621368408,
+   6.191622734069824,
+   5.271501541137695
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 43,
+  "pair": "py21",
+  "side": 1,
+  "lang": "py",
+  "repo": "fsspec",
+  "truth": 2,
+  "resolution": 1,
+  "scores": [
+   8.48442268371582,
+   8.463603019714355,
+   7.756129741668701,
+   6.812093734741211
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 44,
+  "pair": "py22",
+  "side": 0,
+  "lang": "py",
+  "repo": "mpmath",
+  "truth": 1,
+  "resolution": 2,
+  "scores": [
+   6.706762313842773,
+   6.829058647155762,
+   6.459306716918945,
+   5.109716415405273
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 45,
+  "pair": "py22",
+  "side": 1,
+  "lang": "py",
+  "repo": "mpmath",
+  "truth": 2,
+  "resolution": 2,
+  "scores": [
+   6.273096084594727,
+   6.527935028076172,
+   6.033036231994629,
+   4.619265079498291
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 46,
+  "pair": "py23",
+  "side": 0,
+  "lang": "py",
+  "repo": "networkx",
+  "truth": 2,
+  "resolution": 2,
+  "scores": [
+   6.722959995269775,
+   7.3045806884765625,
+   6.6805267333984375,
+   5.639437675476074
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 47,
+  "pair": "py23",
+  "side": 1,
+  "lang": "py",
+  "repo": "networkx",
+  "truth": 1,
+  "resolution": 2,
+  "scores": [
+   7.618290424346924,
+   8.048532485961914,
+   7.627574920654297,
+   6.213152885437012
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 48,
+  "pair": "py24",
+  "side": 0,
+  "lang": "py",
+  "repo": "sympy",
+  "truth": 2,
+  "resolution": 2,
+  "scores": [
+   8.031394958496094,
+   8.248432159423828,
+   7.827893257141113,
+   7.173727035522461
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 49,
+  "pair": "py24",
+  "side": 1,
+  "lang": "py",
+  "repo": "sympy",
+  "truth": 1,
+  "resolution": 2,
+  "scores": [
+   7.964156150817871,
+   8.484113693237305,
+   7.54656457901001,
+   6.47075080871582
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 50,
+  "pair": "py25",
+  "side": 0,
+  "lang": "py",
+  "repo": "mpmath",
+  "truth": 1,
+  "resolution": 2,
+  "scores": [
+   7.477263450622559,
+   7.96060848236084,
+   7.58902645111084,
+   6.112643241882324
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 51,
+  "pair": "py25",
+  "side": 1,
+  "lang": "py",
+  "repo": "mpmath",
+  "truth": 2,
+  "resolution": 2,
+  "scores": [
+   6.25942325592041,
+   6.695326328277588,
+   6.059885025024414,
+   4.655358791351318
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 52,
+  "pair": "py26",
+  "side": 0,
+  "lang": "py",
+  "repo": "networkx",
+  "truth": 1,
+  "resolution": 2,
+  "scores": [
+   7.431281089782715,
+   8.010321617126465,
+   7.4181809425354,
+   5.851158618927002
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 53,
+  "pair": "py26",
+  "side": 1,
+  "lang": "py",
+  "repo": "networkx",
+  "truth": 2,
+  "resolution": 1,
+  "scores": [
+   7.722626686096191,
+   7.513788223266602,
+   7.386519432067871,
+   6.369258880615234
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 54,
+  "pair": "py27",
+  "side": 0,
+  "lang": "py",
+  "repo": "sympy",
+  "truth": 2,
+  "resolution": 2,
+  "scores": [
+   6.720273971557617,
+   6.761330604553223,
+   6.497097015380859,
+   5.591635227203369
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 55,
+  "pair": "py27",
+  "side": 1,
+  "lang": "py",
+  "repo": "sympy",
+  "truth": 1,
+  "resolution": 1,
+  "scores": [
+   7.834667205810547,
+   7.205489635467529,
+   6.685280799865723,
+   5.629587173461914
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 56,
+  "pair": "py28",
+  "side": 0,
+  "lang": "py",
+  "repo": "mpmath",
+  "truth": 2,
+  "resolution": 1,
+  "scores": [
+   7.885837554931641,
+   7.374511241912842,
+   7.231964111328125,
+   6.170950889587402
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 57,
+  "pair": "py28",
+  "side": 1,
+  "lang": "py",
+  "repo": "mpmath",
+  "truth": 3,
+  "resolution": 1,
+  "scores": [
+   7.811674118041992,
+   7.526838302612305,
+   6.712346076965332,
+   5.540472984313965
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 58,
+  "pair": "py29",
+  "side": 0,
+  "lang": "py",
+  "repo": "networkx",
+  "truth": 2,
+  "resolution": 1,
+  "scores": [
+   6.975608825683594,
+   6.696150779724121,
+   6.450448036193848,
+   5.914760589599609
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 59,
+  "pair": "py29",
+  "side": 1,
+  "lang": "py",
+  "repo": "networkx",
+  "truth": 1,
+  "resolution": 1,
+  "scores": [
+   7.792742729187012,
+   7.610044479370117,
+   7.057064056396484,
+   6.052263259887695
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 60,
+  "pair": "py30",
+  "side": 0,
+  "lang": "py",
+  "repo": "sympy",
+  "truth": 2,
+  "resolution": 2,
+  "scores": [
+   7.790207386016846,
+   7.839838981628418,
+   7.253393173217773,
+   5.840146064758301
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 61,
+  "pair": "py30",
+  "side": 1,
+  "lang": "py",
+  "repo": "sympy",
+  "truth": 1,
+  "resolution": 1,
+  "scores": [
+   8.824913024902344,
+   8.753643035888672,
+   7.7587080001831055,
+   7.037939071655273
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 62,
+  "pair": "py31",
+  "side": 0,
+  "lang": "py",
+  "repo": "mpmath",
+  "truth": 2,
+  "resolution": 1,
+  "scores": [
+   6.985960006713867,
+   6.889566898345947,
+   6.491696357727051,
+   5.220537185668945
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 63,
+  "pair": "py31",
+  "side": 1,
+  "lang": "py",
+  "repo": "mpmath",
+  "truth": 1,
+  "resolution": 2,
+  "scores": [
+   7.2401838302612305,
+   7.647171974182129,
+   7.176271915435791,
+   5.720088005065918
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 64,
+  "pair": "ts00",
+  "side": 0,
+  "lang": "ts",
+  "repo": "ajv",
+  "truth": 2,
+  "resolution": 3,
+  "scores": [
+   8.16837215423584,
+   8.225343704223633,
+   9.038381576538086,
+   7.685284614562988
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 65,
+  "pair": "ts00",
+  "side": 1,
+  "lang": "ts",
+  "repo": "ajv",
+  "truth": 1,
+  "resolution": 3,
+  "scores": [
+   7.877962589263916,
+   8.093467712402344,
+   8.18128776550293,
+   7.126386642456055
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 66,
+  "pair": "ts01",
+  "side": 0,
+  "lang": "ts",
+  "repo": "effect",
+  "truth": 2,
+  "resolution": 3,
+  "scores": [
+   7.390812873840332,
+   7.453723907470703,
+   7.624726295471191,
+   6.478509902954102
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 67,
+  "pair": "ts01",
+  "side": 1,
+  "lang": "ts",
+  "repo": "effect",
+  "truth": 1,
+  "resolution": 3,
+  "scores": [
+   7.470999717712402,
+   7.729733943939209,
+   7.847723960876465,
+   6.801231384277344
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 68,
+  "pair": "ts02",
+  "side": 0,
+  "lang": "ts",
+  "repo": "rxjs",
+  "truth": 1,
+  "resolution": 1,
+  "scores": [
+   7.044536590576172,
+   6.925357818603516,
+   6.799630165100098,
+   6.148055076599121
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 69,
+  "pair": "ts02",
+  "side": 1,
+  "lang": "ts",
+  "repo": "rxjs",
+  "truth": 3,
+  "resolution": 3,
+  "scores": [
+   7.682602882385254,
+   7.123536109924316,
+   7.711874008178711,
+   6.767498016357422
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 70,
+  "pair": "ts03",
+  "side": 0,
+  "lang": "ts",
+  "repo": "zod",
+  "truth": 1,
+  "resolution": 3,
+  "scores": [
+   9.122997283935547,
+   9.584370613098145,
+   9.65742015838623,
+   9.111530303955078
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 71,
+  "pair": "ts03",
+  "side": 1,
+  "lang": "ts",
+  "repo": "zod",
+  "truth": 2,
+  "resolution": 3,
+  "scores": [
+   7.209264278411865,
+   7.6288533210754395,
+   7.82342529296875,
+   7.124157428741455
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 72,
+  "pair": "ts04",
+  "side": 0,
+  "lang": "ts",
+  "repo": "ajv",
+  "truth": 1,
+  "resolution": 3,
+  "scores": [
+   7.567119121551514,
+   7.882842063903809,
+   8.072856903076172,
+   6.9706597328186035
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 73,
+  "pair": "ts04",
+  "side": 1,
+  "lang": "ts",
+  "repo": "ajv",
+  "truth": 2,
+  "resolution": 3,
+  "scores": [
+   8.469562530517578,
+   8.464126586914062,
+   9.316287994384766,
+   8.139031410217285
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 74,
+  "pair": "ts05",
+  "side": 0,
+  "lang": "ts",
+  "repo": "effect",
+  "truth": 2,
+  "resolution": 3,
+  "scores": [
+   6.939874172210693,
+   7.483158111572266,
+   7.646867752075195,
+   6.537040710449219
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 75,
+  "pair": "ts05",
+  "side": 1,
+  "lang": "ts",
+  "repo": "effect",
+  "truth": 1,
+  "resolution": 3,
+  "scores": [
+   8.350137710571289,
+   8.765951156616211,
+   8.815680503845215,
+   7.735044479370117
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 76,
+  "pair": "ts06",
+  "side": 0,
+  "lang": "ts",
+  "repo": "rxjs",
+  "truth": 1,
+  "resolution": 1,
+  "scores": [
+   6.992604732513428,
+   6.919414520263672,
+   6.768346786499023,
+   5.343100070953369
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 77,
+  "pair": "ts06",
+  "side": 1,
+  "lang": "ts",
+  "repo": "rxjs",
+  "truth": 2,
+  "resolution": 1,
+  "scores": [
+   7.3325934410095215,
+   7.112793922424316,
+   7.0342698097229,
+   6.039443016052246
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 78,
+  "pair": "ts07",
+  "side": 0,
+  "lang": "ts",
+  "repo": "zod",
+  "truth": 3,
+  "resolution": 3,
+  "scores": [
+   7.760648727416992,
+   7.990346431732178,
+   8.383565902709961,
+   7.735753059387207
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 79,
+  "pair": "ts07",
+  "side": 1,
+  "lang": "ts",
+  "repo": "zod",
+  "truth": 1,
+  "resolution": 3,
+  "scores": [
+   8.681733131408691,
+   9.273796081542969,
+   9.365394592285156,
+   8.549188613891602
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 80,
+  "pair": "ts08",
+  "side": 0,
+  "lang": "ts",
+  "repo": "ajv",
+  "truth": 3,
+  "resolution": 1,
+  "scores": [
+   7.716248512268066,
+   7.3526458740234375,
+   7.536561012268066,
+   6.8576765060424805
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 81,
+  "pair": "ts08",
+  "side": 1,
+  "lang": "ts",
+  "repo": "ajv",
+  "truth": 1,
+  "resolution": 3,
+  "scores": [
+   6.624056816101074,
+   6.298346042633057,
+   7.100680351257324,
+   6.140800476074219
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 82,
+  "pair": "ts09",
+  "side": 0,
+  "lang": "ts",
+  "repo": "effect",
+  "truth": 1,
+  "resolution": 3,
+  "scores": [
+   7.445555686950684,
+   7.801673412322998,
+   8.141337394714355,
+   6.441616535186768
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 83,
+  "pair": "ts09",
+  "side": 1,
+  "lang": "ts",
+  "repo": "effect",
+  "truth": 2,
+  "resolution": 3,
+  "scores": [
+   7.556954860687256,
+   7.962734699249268,
+   8.188568115234375,
+   6.950691223144531
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 84,
+  "pair": "ts10",
+  "side": 0,
+  "lang": "ts",
+  "repo": "rxjs",
+  "truth": 1,
+  "resolution": 1,
+  "scores": [
+   7.415369033813477,
+   7.1122283935546875,
+   7.317034721374512,
+   6.4306182861328125
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 85,
+  "pair": "ts10",
+  "side": 1,
+  "lang": "ts",
+  "repo": "rxjs",
+  "truth": 3,
+  "resolution": 3,
+  "scores": [
+   7.332741737365723,
+   7.194249153137207,
+   7.7012176513671875,
+   6.234628200531006
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 86,
+  "pair": "ts11",
+  "side": 0,
+  "lang": "ts",
+  "repo": "zod",
+  "truth": 2,
+  "resolution": 3,
+  "scores": [
+   7.759223937988281,
+   8.050276756286621,
+   8.463638305664062,
+   7.715849876403809
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 87,
+  "pair": "ts11",
+  "side": 1,
+  "lang": "ts",
+  "repo": "zod",
+  "truth": 1,
+  "resolution": 2,
+  "scores": [
+   7.840118885040283,
+   8.284181594848633,
+   8.116341590881348,
+   7.192234516143799
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 88,
+  "pair": "ts12",
+  "side": 0,
+  "lang": "ts",
+  "repo": "ajv",
+  "truth": 1,
+  "resolution": 3,
+  "scores": [
+   7.242619514465332,
+   7.340275764465332,
+   7.892426490783691,
+   6.560134410858154
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 89,
+  "pair": "ts12",
+  "side": 1,
+  "lang": "ts",
+  "repo": "ajv",
+  "truth": 2,
+  "resolution": 3,
+  "scores": [
+   8.245354652404785,
+   8.093856811523438,
+   8.971563339233398,
+   7.765778541564941
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 90,
+  "pair": "ts13",
+  "side": 0,
+  "lang": "ts",
+  "repo": "effect",
+  "truth": 2,
+  "resolution": 3,
+  "scores": [
+   7.694422721862793,
+   8.022271156311035,
+   8.204605102539062,
+   7.201383590698242
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 91,
+  "pair": "ts13",
+  "side": 1,
+  "lang": "ts",
+  "repo": "effect",
+  "truth": 1,
+  "resolution": 3,
+  "scores": [
+   7.270571708679199,
+   7.363712310791016,
+   7.662075519561768,
+   6.592780113220215
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 92,
+  "pair": "ts14",
+  "side": 0,
+  "lang": "ts",
+  "repo": "rxjs",
+  "truth": 2,
+  "resolution": 3,
+  "scores": [
+   8.009869575500488,
+   7.642951965332031,
+   8.07315444946289,
+   7.063106536865234
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 93,
+  "pair": "ts14",
+  "side": 1,
+  "lang": "ts",
+  "repo": "rxjs",
+  "truth": 1,
+  "resolution": 3,
+  "scores": [
+   7.544085502624512,
+   7.3537139892578125,
+   8.027090072631836,
+   6.926412582397461
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 94,
+  "pair": "ts15",
+  "side": 0,
+  "lang": "ts",
+  "repo": "zod",
+  "truth": 1,
+  "resolution": 3,
+  "scores": [
+   7.336091041564941,
+   7.724802017211914,
+   8.071088790893555,
+   7.331610679626465
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 95,
+  "pair": "ts15",
+  "side": 1,
+  "lang": "ts",
+  "repo": "zod",
+  "truth": 2,
+  "resolution": 1,
+  "scores": [
+   8.951898574829102,
+   8.734378814697266,
+   8.850739479064941,
+   8.15750503540039
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 96,
+  "pair": "ts16",
+  "side": 0,
+  "lang": "ts",
+  "repo": "ajv",
+  "truth": 1,
+  "resolution": 3,
+  "scores": [
+   7.581000328063965,
+   7.545007228851318,
+   8.219599723815918,
+   6.839360237121582
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 97,
+  "pair": "ts16",
+  "side": 1,
+  "lang": "ts",
+  "repo": "ajv",
+  "truth": 2,
+  "resolution": 3,
+  "scores": [
+   7.166726112365723,
+   7.54420280456543,
+   7.5464653968811035,
+   6.360074996948242
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 98,
+  "pair": "ts17",
+  "side": 0,
+  "lang": "ts",
+  "repo": "effect",
+  "truth": 1,
+  "resolution": 1,
+  "scores": [
+   6.890122413635254,
+   6.852087020874023,
+   6.682163238525391,
+   5.6503167152404785
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 99,
+  "pair": "ts17",
+  "side": 1,
+  "lang": "ts",
+  "repo": "effect",
+  "truth": 2,
+  "resolution": 2,
+  "scores": [
+   7.2371721267700195,
+   7.480142593383789,
+   7.352075576782227,
+   6.676959991455078
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 100,
+  "pair": "ts18",
+  "side": 0,
+  "lang": "ts",
+  "repo": "rxjs",
+  "truth": 2,
+  "resolution": 3,
+  "scores": [
+   6.502466678619385,
+   6.538806915283203,
+   6.756984710693359,
+   5.588954925537109
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 101,
+  "pair": "ts18",
+  "side": 1,
+  "lang": "ts",
+  "repo": "rxjs",
+  "truth": 1,
+  "resolution": 3,
+  "scores": [
+   7.33922004699707,
+   7.127452373504639,
+   7.421156883239746,
+   6.555006504058838
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 102,
+  "pair": "ts19",
+  "side": 0,
+  "lang": "ts",
+  "repo": "zod",
+  "truth": 2,
+  "resolution": 3,
+  "scores": [
+   8.93951416015625,
+   9.654149055480957,
+   9.761932373046875,
+   8.949705123901367
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 103,
+  "pair": "ts19",
+  "side": 1,
+  "lang": "ts",
+  "repo": "zod",
+  "truth": 1,
+  "resolution": 3,
+  "scores": [
+   7.0972185134887695,
+   7.508785247802734,
+   7.780015468597412,
+   7.138718128204346
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 104,
+  "pair": "ts20",
+  "side": 0,
+  "lang": "ts",
+  "repo": "ajv",
+  "truth": 2,
+  "resolution": 3,
+  "scores": [
+   6.20711088180542,
+   6.357702255249023,
+   7.1062822341918945,
+   6.076565742492676
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 105,
+  "pair": "ts20",
+  "side": 1,
+  "lang": "ts",
+  "repo": "ajv",
+  "truth": 1,
+  "resolution": 3,
+  "scores": [
+   7.81450891494751,
+   7.522788047790527,
+   8.317922592163086,
+   6.990884780883789
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 106,
+  "pair": "ts21",
+  "side": 0,
+  "lang": "ts",
+  "repo": "effect",
+  "truth": 3,
+  "resolution": 3,
+  "scores": [
+   8.1008939743042,
+   8.026928901672363,
+   8.173213005065918,
+   7.410292148590088
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 107,
+  "pair": "ts21",
+  "side": 1,
+  "lang": "ts",
+  "repo": "effect",
+  "truth": 1,
+  "resolution": 3,
+  "scores": [
+   7.33687686920166,
+   7.320580959320068,
+   7.527122497558594,
+   6.953596115112305
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 108,
+  "pair": "ts22",
+  "side": 0,
+  "lang": "ts",
+  "repo": "rxjs",
+  "truth": 1,
+  "resolution": 3,
+  "scores": [
+   7.180661201477051,
+   7.225336074829102,
+   7.80141544342041,
+   6.790065765380859
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 109,
+  "pair": "ts22",
+  "side": 1,
+  "lang": "ts",
+  "repo": "rxjs",
+  "truth": 2,
+  "resolution": 3,
+  "scores": [
+   8.712119102478027,
+   8.703324317932129,
+   8.737322807312012,
+   8.177556037902832
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 110,
+  "pair": "ts23",
+  "side": 0,
+  "lang": "ts",
+  "repo": "zod",
+  "truth": 1,
+  "resolution": 3,
+  "scores": [
+   7.200926780700684,
+   7.376235008239746,
+   7.698686599731445,
+   7.1219940185546875
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 111,
+  "pair": "ts23",
+  "side": 1,
+  "lang": "ts",
+  "repo": "zod",
+  "truth": 2,
+  "resolution": 3,
+  "scores": [
+   8.87488079071045,
+   9.45273494720459,
+   9.528518676757812,
+   8.78866195678711
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 112,
+  "pair": "ts24",
+  "side": 0,
+  "lang": "ts",
+  "repo": "ajv",
+  "truth": 2,
+  "resolution": 3,
+  "scores": [
+   7.881220817565918,
+   7.654881000518799,
+   8.116936683654785,
+   6.879539489746094
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 113,
+  "pair": "ts24",
+  "side": 1,
+  "lang": "ts",
+  "repo": "ajv",
+  "truth": 1,
+  "resolution": 2,
+  "scores": [
+   8.304374694824219,
+   8.60528564453125,
+   8.57017707824707,
+   7.39054536819458
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 114,
+  "pair": "ts25",
+  "side": 0,
+  "lang": "ts",
+  "repo": "effect",
+  "truth": 2,
+  "resolution": 3,
+  "scores": [
+   6.901476860046387,
+   7.074541091918945,
+   7.33188533782959,
+   6.365941524505615
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 115,
+  "pair": "ts25",
+  "side": 1,
+  "lang": "ts",
+  "repo": "effect",
+  "truth": 1,
+  "resolution": 3,
+  "scores": [
+   7.215177536010742,
+   7.2767438888549805,
+   7.765026092529297,
+   6.67125940322876
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 116,
+  "pair": "ts26",
+  "side": 0,
+  "lang": "ts",
+  "repo": "rxjs",
+  "truth": 2,
+  "resolution": 3,
+  "scores": [
+   6.618119716644287,
+   6.5182600021362305,
+   6.724809646606445,
+   5.727052688598633
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 117,
+  "pair": "ts26",
+  "side": 1,
+  "lang": "ts",
+  "repo": "rxjs",
+  "truth": 1,
+  "resolution": 3,
+  "scores": [
+   6.80049991607666,
+   6.599971771240234,
+   6.89630126953125,
+   6.312493324279785
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 118,
+  "pair": "ts27",
+  "side": 0,
+  "lang": "ts",
+  "repo": "zod",
+  "truth": 3,
+  "resolution": 2,
+  "scores": [
+   8.000604629516602,
+   8.52804946899414,
+   8.281159400939941,
+   7.395236492156982
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 119,
+  "pair": "ts27",
+  "side": 1,
+  "lang": "ts",
+  "repo": "zod",
+  "truth": 1,
+  "resolution": 3,
+  "scores": [
+   7.992733001708984,
+   8.312747955322266,
+   8.508476257324219,
+   7.668098449707031
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 120,
+  "pair": "ts28",
+  "side": 0,
+  "lang": "ts",
+  "repo": "ajv",
+  "truth": 2,
+  "resolution": 3,
+  "scores": [
+   7.599213123321533,
+   7.260304927825928,
+   7.618514060974121,
+   6.521081924438477
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 121,
+  "pair": "ts28",
+  "side": 1,
+  "lang": "ts",
+  "repo": "ajv",
+  "truth": 1,
+  "resolution": 3,
+  "scores": [
+   6.733139991760254,
+   6.748167991638184,
+   7.090533256530762,
+   6.260652542114258
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 122,
+  "pair": "ts29",
+  "side": 0,
+  "lang": "ts",
+  "repo": "effect",
+  "truth": 1,
+  "resolution": 3,
+  "scores": [
+   8.072311401367188,
+   8.697843551635742,
+   8.739788055419922,
+   7.605746746063232
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 123,
+  "pair": "ts29",
+  "side": 1,
+  "lang": "ts",
+  "repo": "effect",
+  "truth": 3,
+  "resolution": 3,
+  "scores": [
+   7.631203651428223,
+   7.946222305297852,
+   8.04412841796875,
+   6.999509811401367
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 124,
+  "pair": "ts30",
+  "side": 0,
+  "lang": "ts",
+  "repo": "rxjs",
+  "truth": 1,
+  "resolution": 1,
+  "scores": [
+   7.717965126037598,
+   7.573041915893555,
+   7.6740288734436035,
+   6.128872871398926
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 125,
+  "pair": "ts30",
+  "side": 1,
+  "lang": "ts",
+  "repo": "rxjs",
+  "truth": 2,
+  "resolution": 3,
+  "scores": [
+   7.138161659240723,
+   7.2344560623168945,
+   7.88955020904541,
+   6.662266731262207
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 126,
+  "pair": "ts31",
+  "side": 0,
+  "lang": "ts",
+  "repo": "zod",
+  "truth": 2,
+  "resolution": 2,
+  "scores": [
+   7.988056659698486,
+   8.475975036621094,
+   8.315116882324219,
+   7.390883445739746
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ },
+ {
+  "i": 127,
+  "pair": "ts31",
+  "side": 1,
+  "lang": "ts",
+  "repo": "zod",
+  "truth": 1,
+  "resolution": 3,
+  "scores": [
+   8.515737533569336,
+   9.107318878173828,
+   9.267229080200195,
+   8.457469940185547
+  ],
+  "completion_passes": false,
+  "completion_is_abcd": false
+ }
+]

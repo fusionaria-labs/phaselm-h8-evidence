@@ -1,0 +1,286 @@
+{
+ "items_per_set": 64,
+ "filler_start": 1335820,
+ "rows": [
+  {
+   "reader": "p2-stack-qreset",
+   "channels": 65536,
+   "horizon_items": 16,
+   "practised": {
+    "inview": {
+     "acc": 1.0,
+     "margin": 13.527,
+     "n": 64
+    },
+    "mem": {
+     "acc": 1.0,
+     "margin": 13.987,
+     "n": 64
+    },
+    "wrong": {
+     "acc": 0.094,
+     "margin": 0.148,
+     "n": 64
+    },
+    "empty": {
+     "acc": 0.109,
+     "margin": 0.091,
+     "n": 64
+    },
+    "h0": {
+     "acc": 1.0,
+     "margin": 13.165,
+     "n": 16
+    },
+    "h1024": {
+     "acc": 0.875,
+     "margin": 6.806,
+     "n": 16
+    },
+    "h4096": {
+     "acc": 0.438,
+     "margin": 2.944,
+     "n": 16
+    },
+    "h16384": {
+     "acc": 0.0,
+     "margin": 1.044,
+     "n": 16
+    }
+   },
+   "never_practised": {
+    "inview": {
+     "acc": 0.906,
+     "margin": 8.179,
+     "n": 64
+    },
+    "mem": {
+     "acc": 0.938,
+     "margin": 8.486,
+     "n": 64
+    },
+    "wrong": {
+     "acc": 0.062,
+     "margin": 0.642,
+     "n": 64
+    },
+    "empty": {
+     "acc": 0.078,
+     "margin": 0.04,
+     "n": 64
+    }
+   },
+   "made_up": {
+    "inview": {
+     "acc": 0.531,
+     "margin": 2.291,
+     "n": 64
+    },
+    "mem": {
+     "acc": 0.656,
+     "margin": 3.124,
+     "n": 64
+    },
+    "wrong": {
+     "acc": 0.109,
+     "margin": -0.25,
+     "n": 64
+    },
+    "empty": {
+     "acc": 0.062,
+     "margin": 0.003,
+     "n": 64
+    }
+   },
+   "gate": {
+    "inview_80": true,
+    "mem_ratio": {
+     "practised": 1.0,
+     "never_practised": 1.035,
+     "made_up": 1.235
+    },
+    "pass": true
+   }
+  },
+  {
+   "reader": "p2-stack-nog",
+   "channels": 65536,
+   "horizon_items": 16,
+   "practised": {
+    "inview": {
+     "acc": 1.0,
+     "margin": 14.314,
+     "n": 64
+    },
+    "mem": {
+     "acc": 1.0,
+     "margin": 14.715,
+     "n": 64
+    },
+    "wrong": {
+     "acc": 0.062,
+     "margin": -0.1,
+     "n": 64
+    },
+    "empty": {
+     "acc": 0.078,
+     "margin": -0.127,
+     "n": 64
+    },
+    "h0": {
+     "acc": 1.0,
+     "margin": 14.191,
+     "n": 16
+    },
+    "h1024": {
+     "acc": 0.875,
+     "margin": 7.64,
+     "n": 16
+    },
+    "h4096": {
+     "acc": 0.5,
+     "margin": 3.39,
+     "n": 16
+    },
+    "h16384": {
+     "acc": 0.0,
+     "margin": 0.94,
+     "n": 16
+    }
+   },
+   "never_practised": {
+    "inview": {
+     "acc": 0.938,
+     "margin": 9.349,
+     "n": 64
+    },
+    "mem": {
+     "acc": 0.922,
+     "margin": 9.358,
+     "n": 64
+    },
+    "wrong": {
+     "acc": 0.062,
+     "margin": 0.799,
+     "n": 64
+    },
+    "empty": {
+     "acc": 0.047,
+     "margin": 0.128,
+     "n": 64
+    }
+   },
+   "made_up": {
+    "inview": {
+     "acc": 0.703,
+     "margin": 4.578,
+     "n": 64
+    },
+    "mem": {
+     "acc": 0.797,
+     "margin": 5.282,
+     "n": 64
+    },
+    "wrong": {
+     "acc": 0.109,
+     "margin": -0.018,
+     "n": 64
+    },
+    "empty": {
+     "acc": 0.031,
+     "margin": 0.163,
+     "n": 64
+    }
+   },
+   "gate": {
+    "inview_80": true,
+    "mem_ratio": {
+     "practised": 1.0,
+     "never_practised": 0.983,
+     "made_up": 1.134
+    },
+    "pass": true
+   }
+  },
+  {
+   "reader": "p2-stack-qreset@0.5",
+   "channels": 65536,
+   "horizon_items": 0,
+   "practised": {
+    "inview": {
+     "acc": 1.0,
+     "margin": 13.589,
+     "n": 64
+    },
+    "mem": {
+     "acc": 1.0,
+     "margin": 14.07,
+     "n": 64
+    },
+    "wrong": {
+     "acc": 0.094,
+     "margin": 0.137,
+     "n": 64
+    },
+    "empty": {
+     "acc": 0.109,
+     "margin": 0.078,
+     "n": 64
+    }
+   },
+   "never_practised": {
+    "inview": {
+     "acc": 0.906,
+     "margin": 8.435,
+     "n": 64
+    },
+    "mem": {
+     "acc": 0.938,
+     "margin": 8.733,
+     "n": 64
+    },
+    "wrong": {
+     "acc": 0.062,
+     "margin": 0.669,
+     "n": 64
+    },
+    "empty": {
+     "acc": 0.078,
+     "margin": 0.039,
+     "n": 64
+    }
+   },
+   "made_up": {
+    "inview": {
+     "acc": 0.531,
+     "margin": 2.431,
+     "n": 64
+    },
+    "mem": {
+     "acc": 0.656,
+     "margin": 3.28,
+     "n": 64
+    },
+    "wrong": {
+     "acc": 0.109,
+     "margin": -0.252,
+     "n": 64
+    },
+    "empty": {
+     "acc": 0.078,
+     "margin": 0.01,
+     "n": 64
+    }
+   },
+   "gate": {
+    "inview_80": true,
+    "mem_ratio": {
+     "practised": 1.0,
+     "never_practised": 1.035,
+     "made_up": 1.235
+    },
+    "pass": true
+   }
+  }
+ ]
+}

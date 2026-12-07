@@ -1,0 +1,46 @@
+{
+ "checkpoint_sha256": "12553dc9d5db8b8da910c4e26aff93d7b4a7373925d5026d8cb3ccdf6ec9f034",
+ "overlap": 0.6065306663513184,
+ "erase": 0.800000011920929,
+ "top": [
+  1
+ ],
+ "closure": [
+  0,
+  1
+ ],
+ "comparisons": {
+  "full vs naive": {
+   "delta_b": {
+    "l2": 6.920150853483973,
+    "cosine_distance": 0.10873272406187584
+   },
+   "logits": {
+    "l2": 19.85440607163166,
+    "cosine_distance": 0.0005446231182011374
+   }
+  },
+  "full vs closure": {
+   "delta_b": {
+    "l2": 4.162251363130917e-07,
+    "cosine_distance": 0.0
+   },
+   "logits": {
+    "l2": 0.0001305077713901563,
+    "cosine_distance": 2.220446049250313e-14
+   }
+  },
+  "naive vs closure": {
+   "delta_b": {
+    "l2": 6.920150917405226,
+    "cosine_distance": 0.10873272552121938
+   },
+   "logits": {
+    "l2": 19.854399771476356,
+    "cosine_distance": 0.0005446227633418843
+   }
+  }
+ },
+ "zero_table_logit_max": 0.0,
+ "gpos": 12
+}

@@ -1,0 +1,644 @@
+{
+ "weights": 19736206,
+ "peak_gb": 6.61,
+ "history": [
+  {
+   "millions": 0.0,
+   "step": 2963,
+   "minutes": 7.2,
+   "tokens_per_s": 46025,
+   "train_loss": {},
+   "tokens_millions": {
+    "raw Python": 5.0,
+    "requests and functions": 10.0,
+    "stories and recall": 5.01
+   },
+   "supervised_millions": {
+    "raw Python": 5.0,
+    "requests and functions": 4.18,
+    "stories and recall": 3.98
+   },
+   "updates": {
+    "raw Python": 813,
+    "requests and functions": 1675,
+    "stories and recall": 475
+   },
+   "biggest_gradient": 0.0,
+   "gradients_over_20": 0,
+   "skipped": 0,
+   "cap_acted": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "story_loss": 1.4918,
+   "python_loss": 2.1231,
+   "requests": {
+    "right": 69,
+    "of": 122,
+    "by_tier": {},
+    "what_happened": {
+     "does not parse": 30,
+     "did not stop": 1,
+     "right": 69,
+     "error when run": 2,
+     "wrong answer": 20
+    }
+   },
+   "docstrings": {
+    "right": 64,
+    "of": 107,
+    "by_tier": {},
+    "what_happened": {
+     "wrong answer": 31,
+     "right": 64,
+     "error when run": 8,
+     "did not stop": 2,
+     "does not parse": 2
+    }
+   },
+   "recall_new_words": {
+    "who": 98.6,
+    "where": 100.0,
+    "two": 92.7
+   },
+   "recall_new_words_real_memory": {
+    "who": 97.6,
+    "where": 99.5,
+    "two": 84.5
+   }
+  },
+  {
+   "millions": 10.01,
+   "step": 4466,
+   "minutes": 11.2,
+   "tokens_per_s": 44658,
+   "train_loss": {
+    "raw Python": 2.114,
+    "requests and functions": 0.344,
+    "stories and recall": 1.538,
+    "recall answers": 0.044
+   },
+   "tokens_millions": {
+    "raw Python": 10.0,
+    "requests and functions": 13.0,
+    "stories and recall": 7.01
+   },
+   "supervised_millions": {
+    "raw Python": 10.0,
+    "requests and functions": 5.43,
+    "stories and recall": 5.57
+   },
+   "updates": {
+    "raw Python": 1627,
+    "requests and functions": 2174,
+    "stories and recall": 665
+   },
+   "biggest_gradient": 2.4,
+   "gradients_over_20": 0,
+   "skipped": 0,
+   "cap_acted": [
+    0.176,
+    0.362,
+    0.133
+   ],
+   "story_loss": 1.502,
+   "python_loss": 2.0856,
+   "requests": {
+    "right": 72,
+    "of": 122,
+    "by_tier": {},
+    "what_happened": {
+     "wrong answer": 43,
+     "right": 72,
+     "does not parse": 1,
+     "error when run": 6
+    }
+   },
+   "docstrings": {
+    "right": 61,
+    "of": 107,
+    "by_tier": {},
+    "what_happened": {
+     "wrong answer": 40,
+     "right": 61,
+     "error when run": 6
+    }
+   },
+   "recall_new_words": {
+    "who": 95.4,
+    "where": 100.0,
+    "two": 86.3
+   },
+   "recall_new_words_real_memory": {
+    "who": 95.8,
+    "where": 100.0,
+    "two": 78.6
+   }
+  },
+  {
+   "millions": 25.0,
+   "step": 6722,
+   "minutes": 17.9,
+   "tokens_per_s": 41890,
+   "train_loss": {
+    "raw Python": 2.068,
+    "requests and functions": 0.306,
+    "stories and recall": 1.55,
+    "recall answers": 0.054
+   },
+   "tokens_millions": {
+    "raw Python": 17.49,
+    "requests and functions": 17.5,
+    "stories and recall": 10.01
+   },
+   "supervised_millions": {
+    "raw Python": 17.49,
+    "requests and functions": 7.29,
+    "stories and recall": 7.96
+   },
+   "updates": {
+    "raw Python": 2847,
+    "requests and functions": 2925,
+    "stories and recall": 950
+   },
+   "biggest_gradient": 7.48,
+   "gradients_over_20": 0,
+   "skipped": 0,
+   "cap_acted": [
+    0.18,
+    0.315,
+    0.124
+   ],
+   "story_loss": 1.5134,
+   "python_loss": 2.0741,
+   "requests": {
+    "right": 79,
+    "of": 122,
+    "by_tier": {},
+    "what_happened": {
+     "error when run": 10,
+     "wrong answer": 32,
+     "right": 79,
+     "does not parse": 1
+    }
+   },
+   "docstrings": {
+    "right": 63,
+    "of": 107,
+    "by_tier": {},
+    "what_happened": {
+     "error when run": 5,
+     "wrong answer": 34,
+     "right": 63,
+     "does not parse": 4,
+     "not allowed code": 1
+    }
+   },
+   "recall_new_words": {
+    "who": 99.2,
+    "where": 100.0,
+    "two": 95.0
+   },
+   "recall_new_words_real_memory": {
+    "who": 97.6,
+    "where": 99.5,
+    "two": 79.8
+   }
+  },
+  {
+   "millions": 50.01,
+   "step": 10482,
+   "minutes": 28.9,
+   "tokens_per_s": 40331,
+   "train_loss": {
+    "raw Python": 2.115,
+    "requests and functions": 0.296,
+    "stories and recall": 1.553,
+    "recall answers": 0.052
+   },
+   "tokens_millions": {
+    "raw Python": 30.0,
+    "requests and functions": 25.0,
+    "stories and recall": 15.01
+   },
+   "supervised_millions": {
+    "raw Python": 30.0,
+    "requests and functions": 10.4,
+    "stories and recall": 11.94
+   },
+   "updates": {
+    "raw Python": 4882,
+    "requests and functions": 4175,
+    "stories and recall": 1425
+   },
+   "biggest_gradient": 3.32,
+   "gradients_over_20": 0,
+   "skipped": 0,
+   "cap_acted": [
+    0.168,
+    0.285,
+    0.11
+   ],
+   "story_loss": 1.5205,
+   "python_loss": 2.0698,
+   "requests": {
+    "right": 75,
+    "of": 122,
+    "by_tier": {},
+    "what_happened": {
+     "error when run": 7,
+     "wrong answer": 40,
+     "right": 75
+    }
+   },
+   "docstrings": {
+    "right": 64,
+    "of": 107,
+    "by_tier": {},
+    "what_happened": {
+     "wrong answer": 36,
+     "error when run": 7,
+     "right": 64
+    }
+   },
+   "recall_new_words": {
+    "who": 99.2,
+    "where": 100.0,
+    "two": 94.3
+   },
+   "recall_new_words_real_memory": {
+    "who": 98.2,
+    "where": 99.5,
+    "two": 86.9
+   }
+  },
+  {
+   "millions": 75.0,
+   "step": 14241,
+   "minutes": 38.9,
+   "tokens_per_s": 40749,
+   "train_loss": {
+    "raw Python": 2.081,
+    "requests and functions": 0.28,
+    "stories and recall": 1.547,
+    "recall answers": 0.062
+   },
+   "tokens_millions": {
+    "raw Python": 42.49,
+    "requests and functions": 32.5,
+    "stories and recall": 20.01
+   },
+   "supervised_millions": {
+    "raw Python": 42.49,
+    "requests and functions": 13.51,
+    "stories and recall": 15.92
+   },
+   "updates": {
+    "raw Python": 6916,
+    "requests and functions": 5425,
+    "stories and recall": 1900
+   },
+   "biggest_gradient": 5.14,
+   "gradients_over_20": 0,
+   "skipped": 0,
+   "cap_acted": [
+    0.145,
+    0.227,
+    0.094
+   ],
+   "story_loss": 1.5192,
+   "python_loss": 2.051,
+   "requests": {
+    "right": 80,
+    "of": 122,
+    "by_tier": {},
+    "what_happened": {
+     "error when run": 5,
+     "wrong answer": 32,
+     "right": 80,
+     "does not parse": 5
+    }
+   },
+   "docstrings": {
+    "right": 63,
+    "of": 107,
+    "by_tier": {},
+    "what_happened": {
+     "wrong answer": 35,
+     "error when run": 6,
+     "right": 63,
+     "not allowed code": 1,
+     "does not parse": 2
+    }
+   },
+   "recall_new_words": {
+    "who": 99.2,
+    "where": 100.0,
+    "two": 93.1
+   },
+   "recall_new_words_real_memory": {
+    "who": 98.2,
+    "where": 99.5,
+    "two": 81.0
+   }
+  },
+  {
+   "millions": 100.0,
+   "step": 18002,
+   "minutes": 45.5,
+   "tokens_per_s": 43987,
+   "train_loss": {
+    "raw Python": 2.072,
+    "requests and functions": 0.252,
+    "stories and recall": 1.547,
+    "recall answers": 0.053
+   },
+   "tokens_millions": {
+    "raw Python": 54.99,
+    "requests and functions": 40.0,
+    "stories and recall": 25.01
+   },
+   "supervised_millions": {
+    "raw Python": 54.99,
+    "requests and functions": 16.62,
+    "stories and recall": 19.89
+   },
+   "updates": {
+    "raw Python": 8951,
+    "requests and functions": 6677,
+    "stories and recall": 2374
+   },
+   "biggest_gradient": 3.66,
+   "gradients_over_20": 0,
+   "skipped": 0,
+   "cap_acted": [
+    0.123,
+    0.179,
+    0.081
+   ],
+   "story_loss": 1.5148,
+   "python_loss": 2.0361,
+   "requests": {
+    "right": 78,
+    "of": 122,
+    "by_tier": {},
+    "what_happened": {
+     "error when run": 7,
+     "wrong answer": 34,
+     "right": 78,
+     "did not stop": 1,
+     "not allowed code": 1,
+     "does not parse": 1
+    }
+   },
+   "docstrings": {
+    "right": 64,
+    "of": 107,
+    "by_tier": {},
+    "what_happened": {
+     "error when run": 10,
+     "wrong answer": 31,
+     "right": 64,
+     "does not parse": 2
+    }
+   },
+   "recall_new_words": {
+    "who": 99.2,
+    "where": 100.0,
+    "two": 93.1
+   },
+   "recall_new_words_real_memory": {
+    "who": 97.6,
+    "where": 99.5,
+    "two": 81.0
+   }
+  },
+  {
+   "millions": 125.0,
+   "step": 21763,
+   "minutes": 52.1,
+   "tokens_per_s": 46417,
+   "train_loss": {
+    "raw Python": 2.051,
+    "requests and functions": 0.233,
+    "stories and recall": 1.535,
+    "recall answers": 0.056
+   },
+   "tokens_millions": {
+    "raw Python": 67.5,
+    "requests and functions": 47.5,
+    "stories and recall": 30.0
+   },
+   "supervised_millions": {
+    "raw Python": 67.5,
+    "requests and functions": 19.73,
+    "stories and recall": 23.86
+   },
+   "updates": {
+    "raw Python": 10986,
+    "requests and functions": 7929,
+    "stories and recall": 2848
+   },
+   "biggest_gradient": 3.86,
+   "gradients_over_20": 0,
+   "skipped": 0,
+   "cap_acted": [
+    0.099,
+    0.144,
+    0.066
+   ],
+   "story_loss": 1.5062,
+   "python_loss": 2.0241,
+   "requests": {
+    "right": 79,
+    "of": 122,
+    "by_tier": {},
+    "what_happened": {
+     "error when run": 7,
+     "wrong answer": 32,
+     "right": 79,
+     "does not parse": 4
+    }
+   },
+   "docstrings": {
+    "right": 64,
+    "of": 107,
+    "by_tier": {},
+    "what_happened": {
+     "error when run": 7,
+     "wrong answer": 34,
+     "right": 64,
+     "does not parse": 2
+    }
+   },
+   "recall_new_words": {
+    "who": 99.2,
+    "where": 100.0,
+    "two": 93.1
+   },
+   "recall_new_words_real_memory": {
+    "who": 97.6,
+    "where": 99.5,
+    "two": 81.0
+   }
+  },
+  {
+   "millions": 150.0,
+   "step": 25523,
+   "minutes": 60.7,
+   "tokens_per_s": 46669,
+   "train_loss": {
+    "raw Python": 2.048,
+    "requests and functions": 0.237,
+    "stories and recall": 1.531,
+    "recall answers": 0.062
+   },
+   "tokens_millions": {
+    "raw Python": 79.99,
+    "requests and functions": 55.0,
+    "stories and recall": 35.01
+   },
+   "supervised_millions": {
+    "raw Python": 79.99,
+    "requests and functions": 22.84,
+    "stories and recall": 27.84
+   },
+   "updates": {
+    "raw Python": 13020,
+    "requests and functions": 9180,
+    "stories and recall": 3323
+   },
+   "biggest_gradient": 7.38,
+   "gradients_over_20": 0,
+   "skipped": 0,
+   "cap_acted": [
+    0.083,
+    0.12,
+    0.055
+   ],
+   "story_loss": 1.5007,
+   "python_loss": 2.0141,
+   "requests": {
+    "right": 79,
+    "of": 122,
+    "by_tier": {},
+    "what_happened": {
+     "error when run": 9,
+     "wrong answer": 32,
+     "right": 79,
+     "does not parse": 2
+    }
+   },
+   "docstrings": {
+    "right": 64,
+    "of": 107,
+    "by_tier": {},
+    "what_happened": {
+     "error when run": 6,
+     "wrong answer": 35,
+     "right": 64,
+     "does not parse": 2
+    }
+   },
+   "recall_new_words": {
+    "who": 99.2,
+    "where": 100.0,
+    "two": 95.0
+   },
+   "recall_new_words_real_memory": {
+    "who": 97.6,
+    "where": 99.5,
+    "two": 83.3
+   }
+  },
+  {
+   "millions": 180.0,
+   "step": 30039,
+   "minutes": 70.4,
+   "tokens_per_s": 47364,
+   "train_loss": {
+    "raw Python": 2.031,
+    "requests and functions": 0.245,
+    "stories and recall": 1.529,
+    "recall answers": 0.053
+   },
+   "tokens_millions": {
+    "raw Python": 94.99,
+    "requests and functions": 64.0,
+    "stories and recall": 41.01
+   },
+   "supervised_millions": {
+    "raw Python": 94.99,
+    "requests and functions": 26.57,
+    "stories and recall": 32.62
+   },
+   "updates": {
+    "raw Python": 15461,
+    "requests and functions": 10685,
+    "stories and recall": 3893
+   },
+   "biggest_gradient": 5.75,
+   "gradients_over_20": 0,
+   "skipped": 0,
+   "cap_acted": [
+    0.069,
+    0.1,
+    0.046
+   ],
+   "story_loss": 1.4981,
+   "python_loss": 2.0101,
+   "requests": {
+    "right": 80,
+    "of": 122,
+    "by_tier": {},
+    "what_happened": {
+     "error when run": 8,
+     "wrong answer": 31,
+     "right": 80,
+     "does not parse": 3
+    }
+   },
+   "docstrings": {
+    "right": 63,
+    "of": 107,
+    "by_tier": {},
+    "what_happened": {
+     "error when run": 6,
+     "wrong answer": 37,
+     "right": 63,
+     "does not parse": 1
+    }
+   },
+   "recall_new_words": {
+    "who": 99.2,
+    "where": 100.0,
+    "two": 95.0
+   },
+   "recall_new_words_real_memory": {
+    "who": 97.6,
+    "where": 99.5,
+    "two": 83.3
+   }
+  }
+ ],
+ "settings": {
+  "name": "main-20m",
+  "millions": 180.0,
+  "from_15m": false,
+  "cosine": true,
+  "resume": false,
+  "lr": 0.0002,
+  "weight": 0.25,
+  "gru_cap": 12.0,
+  "real": 0.15,
+  "gb": 9.0,
+  "warm": 100,
+  "seed": 1701,
+  "raw_rows": 12,
+  "story_rows": 32,
+  "recall_rows": 10,
+  "prompted_tokens": 6144,
+  "stop_after": 0
+ }
+}
